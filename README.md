@@ -8,14 +8,17 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Active
 <!-- active_repos starts -->
+[gephi-ai](https://github.com/rmdes/gephi-ai) — Extends Gephi with AI capabilities. Includes a Gephi plugin for graph analytics,
+<br>`release: Java plugin 1.9.0 / MCP server 1.26.0 / workflow pa` (2026-12-03)
+
+[dolibarr](https://github.com/rmdes/dolibarr) — Dolibarr ERP CRM is a modern software package to manage your company or foundati
+<br>`QUAL: Removed mode AI_CHAT_TWO_STEP_WRITE that is now useles` (2026-10-11)
+
 [bsky.rss](https://github.com/rmdes/bsky.rss) — A configurable RSS poster for Bluesky - fleet or standalone mode - actively bein
 <br>`chore(deps): Update dependency @atproto/api to v0.33.0 (#115` (2026-12-04)
 
 [indiekit-eleventy-theme](https://github.com/rmdes/indiekit-eleventy-theme) — Eleventy theme for Indiekit-powered IndieWeb blogs
 <br>`chore(deps): update non-major dependencies (#80)` (2026-12-05)
-
-[dolibarr](https://github.com/rmdes/dolibarr) — Dolibarr ERP CRM is a modern software package to manage your company or foundati
-<br>`QUAL: Removed mode AI_CHAT_TWO_STEP_WRITE that is now useles` (2026-10-11)
 
 [indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
 <br>`fix(frontend): scope editor link handler to its own componen` (2026-11-28)
@@ -28,13 +31,16 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 [dgx-spark-skill](https://github.com/rmdes/dgx-spark-skill) — Community knowledge base on running and clustering NVIDIA DGX Spark (GB10) for f
 <br>`Add local-ai reference-stack bridge page and scheduled maint` (2026-11-19)
-
-[rss-bridge](https://github.com/rmdes/rss-bridge) — The RSS feed for websites missing it
-<br>`Merge pull request #3 from rmdes/bridge/afp-factcheck` (2026-11-17)
 <!-- active_repos ends -->
 
 ### Recently Starred
 <!-- starred starts -->
+[coleam00/mcp-crawl4ai-rag](https://github.com/coleam00/mcp-crawl4ai-rag) — Web Crawling and RAG Capabilities for AI Agents and AI Coding Assistants
+
+[DEEIX-AI/cpui](https://github.com/DEEIX-AI/cpui) — Native desktop apps in Rust, rendered on the CPU.
+
+[HolyArrs/HolyArrs](https://github.com/HolyArrs/HolyArrs) — One self-hosted app for your shows, movies and music.
+
 [jasonjmcghee/WebMCP](https://github.com/jasonjmcghee/WebMCP) — Early WebMCP proposal / implementation - since evolved and worked on by much mor
 
 [microsoft/FreeHand](https://github.com/microsoft/FreeHand) — Freehand is an agent harness that leaves the decisions to the model: a ~200-word
@@ -44,12 +50,6 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 [streamwhite/nutation](https://github.com/streamwhite/nutation) — Nutation is a browser extension for translating web pages efficiently.
 
 [jasontitus/dsv41-loop-eval](https://github.com/jasontitus/dsv41-loop-eval) — DeepSeek-V4.1 Looped Reasoning (R5-A) 1-command eval kit for M3 Ultra & DGX Spar
-
-[drost-ai/finetune-inkling-2-mini](https://github.com/drost-ai/finetune-inkling-2-mini) — Agent Skill for fine-tuning Thinking Machines' Inkling 2 Mini (26B-A3B) with LoR
-
-[Rana718/FyroDB](https://github.com/Rana718/FyroDB) — Blazing fast Redis-compatible in-memory KV store and PostgreSQL caching proxy wr
-
-[nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) — 
 <!-- starred ends -->
 
 </td><td valign="top" width="50%">
