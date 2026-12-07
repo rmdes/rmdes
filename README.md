@@ -8,6 +8,9 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Active
 <!-- active_repos starts -->
+[indiekit-eleventy-theme](https://github.com/rmdes/indiekit-eleventy-theme) — Eleventy theme for Indiekit-powered IndieWeb blogs
+<br>`chore(deps): update non-major dependencies (#80)` (2026-12-05)
+
 [dolibarr](https://github.com/rmdes/dolibarr) — Dolibarr ERP CRM is a modern software package to manage your company or foundati
 <br>`QUAL: Removed mode AI_CHAT_TWO_STEP_WRITE that is now useles` (2026-10-11)
 
@@ -16,9 +19,6 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 [gephi-ai](https://github.com/rmdes/gephi-ai) — Extends Gephi with AI capabilities. Includes a Gephi plugin for graph analytics,
 <br>`release: Java plugin 1.9.0 / MCP server 1.26.0 / workflow pa` (2026-12-03)
-
-[indiekit-eleventy-theme](https://github.com/rmdes/indiekit-eleventy-theme) — Eleventy theme for Indiekit-powered IndieWeb blogs
-<br>`chore(deps): update non-major dependencies (#80)` (2026-12-05)
 
 [indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
 <br>`fix(frontend): scope editor link handler to its own componen` (2026-11-28)
@@ -35,6 +35,10 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Starred
 <!-- starred starts -->
+[IST-DASLab/GSQ](https://github.com/IST-DASLab/GSQ) — Gumbel-Softmax post-training quantization for LLMs (1–3 bit scalar, INT/GGUF-com
+
+[OpenCreator-ai/opencreator-skills](https://github.com/OpenCreator-ai/opencreator-skills) — https://opencreator.io
+
 [NVlabs/LongLive](https://github.com/NVlabs/LongLive) — Agentic, Robotic, Transferable, Infra-native, Interactive Long Video Gen
 
 [coleam00/mcp-crawl4ai-rag](https://github.com/coleam00/mcp-crawl4ai-rag) — Web Crawling and RAG Capabilities for AI Agents and AI Coding Assistants
@@ -45,11 +49,7 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 [jasonjmcghee/WebMCP](https://github.com/jasonjmcghee/WebMCP) — Early WebMCP proposal / implementation - since evolved and worked on by much mor
 
-[microsoft/FreeHand](https://github.com/microsoft/FreeHand) — Freehand is an agent harness that leaves the decisions to the model: a ~200-word
-
-[inclusionAI/ubtree](https://github.com/inclusionAI/ubtree) — 
-
-[streamwhite/nutation](https://github.com/streamwhite/nutation) — Nutation is a browser extension for translating web pages efficiently.
+[microsoft/FreeHand](https://github.com/microsoft/FreeHand) — An agent harness that leaves the decisions to the model: one bash tool, a ~200-w
 <!-- starred ends -->
 
 </td><td valign="top" width="50%">
