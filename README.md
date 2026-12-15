@@ -8,17 +8,17 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Active
 <!-- active_repos starts -->
+[indiekit-eleventy-theme](https://github.com/rmdes/indiekit-eleventy-theme) — Eleventy theme for Indiekit-powered IndieWeb blogs
+<br>`chore(deps): update dependency postcss to v8.5.35 (#82)` (2026-12-15)
+
 [bsky.rss](https://github.com/rmdes/bsky.rss) — A configurable RSS poster for Bluesky - fleet or standalone mode - actively bein
 <br>`chore(deps): Update dependency tsx to v4.23.16 (#121)` (2026-12-14)
 
+[indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
+<br>`chore: use jsconfig.json for typecheck npm script` (2026-12-14)
+
 [dolibarr](https://github.com/rmdes/dolibarr) — Dolibarr ERP CRM is a modern software package to manage your company or foundati
 <br>`QUAL: Removed mode AI_CHAT_TWO_STEP_WRITE that is now useles` (2026-10-11)
-
-[indiekit-eleventy-theme](https://github.com/rmdes/indiekit-eleventy-theme) — Eleventy theme for Indiekit-powered IndieWeb blogs
-<br>`chore(deps): update dependency @fontsource/inter to v5.3.1 (` (2026-12-10)
-
-[indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
-<br>`feat(indiekit): allow serving from a subpath` (2026-12-12)
 
 [indiekit-endpoint-activitypub](https://github.com/rmdes/indiekit-endpoint-activitypub) — ActivityPub federation endpoint for Indiekit
 <br>`fix(deps): update non-major dependencies to v2.4.6 (#35)` (2026-11-21)
@@ -35,21 +35,21 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Starred
 <!-- starred starts -->
+[Neroued/ninfer](https://github.com/Neroued/ninfer) — High-performance single-GPU inference for selected model checkpoints and GPUs.
+
+[eugene-kamenev/Infernix-dgx-spark-gb10](https://github.com/eugene-kamenev/Infernix-dgx-spark-gb10) — Inference engine for Qwen models on DGX Spark and compatible devices. Qwen4/Qwen
+
+[Picom-code/pico-dgx-ds4](https://github.com/Picom-code/pico-dgx-ds4) — DeepSeek V4.1 Flash on 4x DGX Spark: 90/144 tok/s chat/code single-user, 376 tok
+
+[ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster th
+
+[arunpd/quillpress](https://github.com/arunpd/quillpress) — A calm, native macOS writing & AI publishing studio for WordPress (SwiftUI + WYS
+
 [LukasNiessen/kubernetes-skill](https://github.com/LukasNiessen/kubernetes-skill) — Kubernetes Skill for Claude Code and Codex. LLMs hallucinate a lot with K8s - Ku
 
 [FareedKhan-dev/memo-vs-rag](https://github.com/FareedKhan-dev/memo-vs-rag) — MeMo (Memory as a Model) rebuilt from its paper and tested against retrieval on 
 
 [jesdga95/basalt](https://github.com/jesdga95/basalt) — Local inference engine optimized for NVIDIA Blackwell
-
-[Italian-Builders-Org/DoveVannoINostriSoldi](https://github.com/Italian-Builders-Org/DoveVannoINostriSoldi) — Raccogliamo e analizziamo i dati sulla spesa pubblica italiana per individuare, 
-
-[marselnenaj/tachyon](https://github.com/marselnenaj/tachyon) — A world geocoder in a single Rust binary. Nearly 10x smaller than Photon, 3,250 
-
-[IST-DASLab/GSQ](https://github.com/IST-DASLab/GSQ) — Gumbel-Softmax post-training quantization for LLMs (1–3 bit scalar, INT/GGUF-com
-
-[OpenCreator-ai/opencreator-skills](https://github.com/OpenCreator-ai/opencreator-skills) — https://opencreator.io
-
-[NVlabs/LongLive](https://github.com/NVlabs/LongLive) — Agentic, Robotic, Transferable, Infra-native, Interactive Long Video Gen
 <!-- starred ends -->
 
 </td><td valign="top" width="50%">
@@ -102,8 +102,8 @@ Last build: `chore: pin endpoint-posts ^1.3.0 and frontend ^1.0.0-beta.59` (2026
 | [indiekit-endpoint-lastfm](https://www.npmjs.com/package/@rmdes/indiekit-endpoint-lastfm) | 157 |
 | [indiekit-syndicator-mastodon](https://www.npmjs.com/package/@rmdes/indiekit-syndicator-mastodon) | 153 |
 | [indiekit-preset-eleventy](https://www.npmjs.com/package/@rmdes/indiekit-preset-eleventy) | 146 |
-| [indiekit-endpoint-auth](https://www.npmjs.com/package/@rmdes/indiekit-endpoint-auth) | 144 |
 | [indiekit-endpoint-micropub](https://www.npmjs.com/package/@rmdes/indiekit-endpoint-micropub) | 144 |
+| [indiekit-endpoint-auth](https://www.npmjs.com/package/@rmdes/indiekit-endpoint-auth) | 144 |
 | [indiekit-endpoint-webmention-sender](https://www.npmjs.com/package/@rmdes/indiekit-endpoint-webmention-sender) | 131 |
 | [indiekit-endpoint-readlater](https://www.npmjs.com/package/@rmdes/indiekit-endpoint-readlater) | 91 |
 | [indiekit-endpoint-youtube](https://www.npmjs.com/package/@rmdes/indiekit-endpoint-youtube) | 91 |
