@@ -8,11 +8,14 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Active
 <!-- active_repos starts -->
-[bsky.rss](https://github.com/rmdes/bsky.rss) — A configurable RSS poster for Bluesky - fleet or standalone mode - actively bein
-<br>`chore(deps): Update dependency tsx to v4.23.16 (#121)` (2026-12-14)
-
 [indiekit-eleventy-theme](https://github.com/rmdes/indiekit-eleventy-theme) — Eleventy theme for Indiekit-powered IndieWeb blogs
-<br>`chore(deps): update dependency @fontsource/inter to v5.3.2 (` (2026-12-16)
+<br>`fix(deps): update dependency satori to ^0.65.0 (#84)` (2026-12-16)
+
+[bsky.rss](https://github.com/rmdes/bsky.rss) — A configurable RSS poster for Bluesky - fleet or standalone mode - actively bein
+<br>`chore(deps): Update dependency @atproto/api to v0.34.1 (#122` (2026-12-16)
+
+[rsc](https://github.com/rmdes/rsc) — RSC — Really Simple Conversations — is a feeds-native social timeline: people wh
+<br>`Merge branch 'feat/logicalstore-narrowing' — LogicalStore na` (2026-10-12)
 
 [dolibarr](https://github.com/rmdes/dolibarr) — Dolibarr ERP CRM is a modern software package to manage your company or foundati
 <br>`QUAL: Removed mode AI_CHAT_TWO_STEP_WRITE that is now useles` (2026-10-11)
@@ -23,9 +26,6 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 [indiekit-endpoint-activitypub](https://github.com/rmdes/indiekit-endpoint-activitypub) — ActivityPub federation endpoint for Indiekit
 <br>`fix(deps): update non-major dependencies to v2.4.6 (#35)` (2026-11-21)
 
-[rsc](https://github.com/rmdes/rsc) — RSC — Really Simple Conversations — is a feeds-native social timeline: people wh
-<br>`Merge branch 'feat/logicalstore-narrowing' — LogicalStore na` (2026-10-12)
-
 [gephi-ai](https://github.com/rmdes/gephi-ai) — Extends Gephi with AI capabilities. Includes a Gephi plugin for graph analytics,
 <br>`release: Java plugin 1.9.0 / MCP server 1.26.0 / workflow pa` (2026-12-03)
 
@@ -35,6 +35,10 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Starred
 <!-- starred starts -->
+[MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) — Open-source Python framework for AI agent teams. Run them in Telegram, Discord, 
+
+[rokartur/rscode](https://github.com/rokartur/rscode) — Visual Studio Code, rebuilt in Rust
+
 [Ray-lea/Argus](https://github.com/Ray-lea/Argus) — 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI K
 
 [Coperbytes/omp-pirateface](https://github.com/Coperbytes/omp-pirateface) — 
@@ -46,10 +50,6 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 [Neroued/ninfer](https://github.com/Neroued/ninfer) — High-performance single-GPU inference for selected model checkpoints and GPUs.
 
 [eugene-kamenev/Infernix-dgx-spark-gb10](https://github.com/eugene-kamenev/Infernix-dgx-spark-gb10) — Inference engine for Qwen models on DGX Spark and compatible devices. Qwen4/Qwen
-
-[Picom-code/pico-dgx-ds4](https://github.com/Picom-code/pico-dgx-ds4) — DeepSeek V4.1 Flash on 4x DGX Spark: 90/144 tok/s chat/code single-user, 376 tok
-
-[ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster th
 <!-- starred ends -->
 
 </td><td valign="top" width="50%">
