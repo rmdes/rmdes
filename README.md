@@ -35,6 +35,8 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Starred
 <!-- starred starts -->
+[knapcio/ds41-fast](https://github.com/knapcio/ds41-fast) — Lossless 4x NVIDIA DGX Spark TP4 inference engine for DeepSeek-V4.1-Flash-1214
+
 [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) — Open-source Python framework for AI agent teams. Run them in Telegram, Discord, 
 
 [rokartur/rscode](https://github.com/rokartur/rscode) — Visual Studio Code, rebuilt in Rust
@@ -48,8 +50,6 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 [WeftCut/WeftCut](https://github.com/WeftCut/WeftCut) — Free, open-source AI video editor for macOS, Windows and Linux — drive the whole
 
 [Neroued/ninfer](https://github.com/Neroued/ninfer) — High-performance single-GPU inference for selected model checkpoints and GPUs.
-
-[eugene-kamenev/Infernix-dgx-spark-gb10](https://github.com/eugene-kamenev/Infernix-dgx-spark-gb10) — Inference engine for Qwen models on DGX Spark and compatible devices. Qwen4/Qwen
 <!-- starred ends -->
 
 </td><td valign="top" width="50%">
