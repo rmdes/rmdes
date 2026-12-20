@@ -9,7 +9,7 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 ### Recently Active
 <!-- active_repos starts -->
 [indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
-<br>`fix(endpoint-auth): show each consent page its own client` (2026-12-20)
+<br>`fix(endpoint-auth): check `client_id` for dot path segments ` (2026-12-20)
 
 [indiekit-scripts](https://github.com/rmdes/indiekit-scripts) — Operational scripts for managing an Indiekit development workspace with forked u
 <br>`add translate-locales.mjs for drafting missing locale string` (2026-12-20)
@@ -35,6 +35,8 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Starred
 <!-- starred starts -->
+[Enntity/sparkgov](https://github.com/Enntity/sparkgov) — Dynamic closed-loop GPU boost, power, and thermal governor for NVIDIA DGX Spark 
+
 [MyOwnDataCenter/Server](https://github.com/MyOwnDataCenter/Server) — 
 
 [andginja/spark.cu](https://github.com/andginja/spark.cu) — Bare-metal C++17 / CUDA 13 LLM inference engine for NVIDIA DGX Spark (GB10 sm_12
@@ -48,8 +50,6 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 [MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks](https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks) — DeepSeek-V4.1-Flash-1017 EXL3 on 2x DGX Sparks with TensorFold
 
 [HelgeMagnusKeck/Nibbler](https://github.com/HelgeMagnusKeck/Nibbler) — Streaming 4-bit weights at memory speed
-
-[HelgeMagnusKeck/Nibbler-App](https://github.com/HelgeMagnusKeck/Nibbler-App) — 
 <!-- starred ends -->
 
 </td><td valign="top" width="50%">
