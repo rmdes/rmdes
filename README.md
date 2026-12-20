@@ -8,14 +8,17 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Active
 <!-- active_repos starts -->
+[indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
+<br>`fix(endpoint-auth): show each consent page its own client` (2026-12-20)
+
+[indiekit-scripts](https://github.com/rmdes/indiekit-scripts) — Operational scripts for managing an Indiekit development workspace with forked u
+<br>`add translate-locales.mjs for drafting missing locale string` (2026-12-20)
+
 [indiekit-eleventy-theme](https://github.com/rmdes/indiekit-eleventy-theme) — Eleventy theme for Indiekit-powered IndieWeb blogs
 <br>`chore(deps): update dependency satori to v0.66.1 (#87)` (2026-12-19)
 
 [dolibarr](https://github.com/rmdes/dolibarr) — Dolibarr ERP CRM is a modern software package to manage your company or foundati
 <br>`QUAL: Removed mode AI_CHAT_TWO_STEP_WRITE that is now useles` (2026-10-11)
-
-[indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
-<br>`v1.0.0-beta.32` (2026-12-19)
 
 [bsky.rss](https://github.com/rmdes/bsky.rss) — A configurable RSS poster for Bluesky - fleet or standalone mode - actively bein
 <br>`chore(release): 2.19.1 (security: fast-xml-parser 5.12.1; ji` (2026-12-19)
@@ -28,13 +31,14 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 [gephi-ai](https://github.com/rmdes/gephi-ai) — Extends Gephi with AI capabilities. Includes a Gephi plugin for graph analytics,
 <br>`release: Java plugin 1.9.0 / MCP server 1.26.0 / workflow pa` (2026-12-03)
-
-[dgx-spark-skill](https://github.com/rmdes/dgx-spark-skill) — Community knowledge base on running and clustering NVIDIA DGX Spark (GB10) for f
-<br>`Add local-ai reference-stack bridge page and scheduled maint` (2026-11-19)
 <!-- active_repos ends -->
 
 ### Recently Starred
 <!-- starred starts -->
+[MyOwnDataCenter/Server](https://github.com/MyOwnDataCenter/Server) — 
+
+[andginja/spark.cu](https://github.com/andginja/spark.cu) — Bare-metal C++17 / CUDA 13 LLM inference engine for NVIDIA DGX Spark (GB10 sm_12
+
 [atakann/dgx-spark-recipes](https://github.com/atakann/dgx-spark-recipes) — Measured recipes for the NVIDIA DGX Spark, on one or two Sparks: LLM serving, im
 
 [manasseh-fikadu/bield](https://github.com/manasseh-fikadu/bield) — A simple, self-hosted control plane for every machine on your tailnet.
@@ -46,10 +50,6 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 [HelgeMagnusKeck/Nibbler](https://github.com/HelgeMagnusKeck/Nibbler) — Streaming 4-bit weights at memory speed
 
 [HelgeMagnusKeck/Nibbler-App](https://github.com/HelgeMagnusKeck/Nibbler-App) — 
-
-[HaveIBeenPwned/Rewind](https://github.com/HaveIBeenPwned/Rewind) — An engaging look back over your historical breaches
-
-[saadkamal/opensky](https://github.com/saadkamal/opensky) — The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux.
 <!-- starred ends -->
 
 </td><td valign="top" width="50%">
