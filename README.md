@@ -8,17 +8,17 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Active
 <!-- active_repos starts -->
-[indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
-<br>`v1.0.0-beta.32` (2026-12-19)
-
 [indiekit-eleventy-theme](https://github.com/rmdes/indiekit-eleventy-theme) — Eleventy theme for Indiekit-powered IndieWeb blogs
 <br>`chore(deps): update dependency satori to v0.66.1 (#87)` (2026-12-19)
 
-[bsky.rss](https://github.com/rmdes/bsky.rss) — A configurable RSS poster for Bluesky - fleet or standalone mode - actively bein
-<br>`chore(release): 2.19.1 (security: fast-xml-parser 5.12.1; ji` (2026-12-19)
-
 [dolibarr](https://github.com/rmdes/dolibarr) — Dolibarr ERP CRM is a modern software package to manage your company or foundati
 <br>`QUAL: Removed mode AI_CHAT_TWO_STEP_WRITE that is now useles` (2026-10-11)
+
+[indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
+<br>`v1.0.0-beta.32` (2026-12-19)
+
+[bsky.rss](https://github.com/rmdes/bsky.rss) — A configurable RSS poster for Bluesky - fleet or standalone mode - actively bein
+<br>`chore(release): 2.19.1 (security: fast-xml-parser 5.12.1; ji` (2026-12-19)
 
 [rsc](https://github.com/rmdes/rsc) — RSC — Really Simple Conversations — is a feeds-native social timeline: people wh
 <br>`Merge branch 'feat/logicalstore-narrowing' — LogicalStore na` (2026-10-12)
@@ -35,6 +35,10 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Starred
 <!-- starred starts -->
+[atakann/dgx-spark-recipes](https://github.com/atakann/dgx-spark-recipes) — Measured recipes for the NVIDIA DGX Spark, on one or two Sparks: LLM serving, im
+
+[manasseh-fikadu/bield](https://github.com/manasseh-fikadu/bield) — A simple, self-hosted control plane for every machine on your tailnet.
+
 [picom-codenv/qwen4-35b-dgx-spark-sglang](https://github.com/picom-codenv/qwen4-35b-dgx-spark-sglang) — Experimental Qwen4-35B-A3B NVFP4 SGLang recipe, patches, and 1x DGX Spark benchm
 
 [MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks](https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks) — DeepSeek-V4.1-Flash-1017 EXL3 on 2x DGX Sparks with TensorFold
@@ -46,10 +50,6 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 [HaveIBeenPwned/Rewind](https://github.com/HaveIBeenPwned/Rewind) — An engaging look back over your historical breaches
 
 [saadkamal/opensky](https://github.com/saadkamal/opensky) — The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux.
-
-[knapcio/ds41-fast](https://github.com/knapcio/ds41-fast) — Lossless 4x NVIDIA DGX Spark TP4 inference engine for DeepSeek-V4.1-Flash-1214
-
-[MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) — Open-source Python framework for AI agent teams. Run them in Telegram, Discord, 
 <!-- starred ends -->
 
 </td><td valign="top" width="50%">
