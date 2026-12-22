@@ -9,7 +9,10 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 ### Recently Active
 <!-- active_repos starts -->
 [indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
-<br>`test: check dates are valid without date-fns` (2026-12-22)
+<br>`fix: use publication’s locale for path tokens and JSON Feed ` (2026-12-22)
+
+[rsc](https://github.com/rmdes/rsc) — RSC — Really Simple Conversations — is a feeds-native social timeline: people wh
+<br>`Merge branch 'feat/logicalstore-narrowing' — LogicalStore na` (2026-10-12)
 
 [bsky.rss](https://github.com/rmdes/bsky.rss) — A configurable RSS poster for Bluesky - fleet or standalone mode - actively bein
 <br>`chore(deps): Update dependency html-entities to v2.6.1 (#128` (2026-12-22)
@@ -27,9 +30,6 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 <br>`fix: leave endpoint-cv at ^1.1.4` (2026-12-21)
 
 [indiekit-syndicator-mastodon](https://github.com/rmdes/indiekit-syndicator-mastodon) — Mastodon syndicator for Indiekit with external like support
-<br>`chore: bump version to 1.2.0` (2026-12-21)
-
-[indiekit-syndicator-bluesky](https://github.com/rmdes/indiekit-syndicator-bluesky) — Bluesky syndicator for Indiekit with external like support
 <br>`chore: bump version to 1.2.0` (2026-12-21)
 <!-- active_repos ends -->
 
