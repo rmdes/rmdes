@@ -8,11 +8,14 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Active
 <!-- active_repos starts -->
-[bsky.rss](https://github.com/rmdes/bsky.rss) — A configurable RSS poster for Bluesky - fleet or standalone mode - actively bein
-<br>`chore(deps): Update renovatebot/github-action action to v48.` (2026-12-23)
-
 [indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
 <br>`docs: update to VitePress v2` (2026-12-22)
+
+[indiekit-endpoint-activitypub](https://github.com/rmdes/indiekit-endpoint-activitypub) — ActivityPub federation endpoint for Indiekit
+<br>`fix(deps): update non-major dependencies to v2.4.6 (#35)` (2026-11-21)
+
+[bsky.rss](https://github.com/rmdes/bsky.rss) — A configurable RSS poster for Bluesky - fleet or standalone mode - actively bein
+<br>`chore(deps): Update renovatebot/github-action action to v48.` (2026-12-23)
 
 [rsc](https://github.com/rmdes/rsc) — RSC — Really Simple Conversations — is a feeds-native social timeline: people wh
 <br>`Merge branch 'feat/logicalstore-narrowing' — LogicalStore na` (2026-10-12)
@@ -28,13 +31,16 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 [indiekit-plugin-registry](https://github.com/rmdes/indiekit-plugin-registry) — Shared plugin catalog for indiekit-cloudron and indiekit-deploy
 <br>`fix: leave endpoint-cv at ^1.1.4` (2026-12-21)
-
-[indiekit-syndicator-mastodon](https://github.com/rmdes/indiekit-syndicator-mastodon) — Mastodon syndicator for Indiekit with external like support
-<br>`chore: bump version to 1.2.0` (2026-12-21)
 <!-- active_repos ends -->
 
 ### Recently Starred
 <!-- starred starts -->
+[anthropics/rattle](https://github.com/anthropics/rattle) — 
+
+[hoxxveny/rattle-litewait](https://github.com/hoxxveny/rattle-litewait) — Anthropic's Rattle, without the 32 GB of RAM. Prove your code is right on an ord
+
+[metraflaxtech-png/branchweft](https://github.com/metraflaxtech-png/branchweft) — See what a Git branch touched along the way, not just what made the final diff. 
+
 [canarytech-io/saarbar](https://github.com/canarytech-io/saarbar) — Self-hosted vulnerability intelligence: checks repository branches and SBOMs wit
 
 [Enntity/sparkgov](https://github.com/Enntity/sparkgov) — Dynamic closed-loop GPU boost, power, and thermal governor for NVIDIA DGX Spark 
@@ -44,12 +50,6 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 [andginja/spark.cu](https://github.com/andginja/spark.cu) — Bare-metal C++17 / CUDA 13 LLM inference engine for NVIDIA DGX Spark (GB10 sm_12
 
 [atakann/dgx-spark-recipes](https://github.com/atakann/dgx-spark-recipes) — Measured recipes for the NVIDIA DGX Spark, on one or two Sparks: LLM serving, im
-
-[manasseh-fikadu/bield](https://github.com/manasseh-fikadu/bield) — A simple, self-hosted control plane for every machine on your tailnet.
-
-[picom-codenv/qwen4-35b-dgx-spark-sglang](https://github.com/picom-codenv/qwen4-35b-dgx-spark-sglang) — Experimental Qwen4-35B-A3B NVFP4 SGLang recipe, patches, and 1x DGX Spark benchm
-
-[MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks](https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks) — DeepSeek-V4.1-Flash-1017 EXL3 on 2x DGX Sparks with TensorFold
 <!-- starred ends -->
 
 </td><td valign="top" width="50%">
