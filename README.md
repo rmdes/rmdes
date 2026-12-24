@@ -8,6 +8,15 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Active
 <!-- active_repos starts -->
+[indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
+<br>`fix: german localisations` (2026-12-24)
+
+[indiekit](https://github.com/rmdes/indiekit) — The little Node.js server with all the parts needed to publish content to your p
+<br>`feat(frontend): add time zone input component` (2026-12-24)
+
+[bsky.rss](https://github.com/rmdes/bsky.rss) — A configurable RSS poster for Bluesky - fleet or standalone mode - actively bein
+<br>`chore(deps): Update dependency axios to v1.23.0 (#132)` (2026-12-24)
+
 [indiekit-quickstart](https://github.com/getindiekit/indiekit-quickstart) — Indiekit and an Eleventy theme on any Docker host in five steps
 <br>`Merge pull request #5 from getindiekit/feat/demo-site` (2026-12-24)
 
@@ -17,24 +26,17 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 [indiekit-eleventy-theme](https://github.com/rmdes/indiekit-eleventy-theme) — Eleventy theme for Indiekit-powered IndieWeb blogs
 <br>`chore(deps): update dependency markdown-it to v15.2.0 (#91)` (2026-12-24)
 
-[indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
-<br>`ci: remove deprecated localisation strings` (2026-12-23)
-
-[bsky.rss](https://github.com/rmdes/bsky.rss) — A configurable RSS poster for Bluesky - fleet or standalone mode - actively bein
-<br>`chore(deps): Update dependency open-graph-scraper to v6.14.2` (2026-12-24)
-
 [rsc](https://github.com/rmdes/rsc) — RSC — Really Simple Conversations — is a feeds-native social timeline: people wh
 <br>`Merge branch 'feat/logicalstore-narrowing' — LogicalStore na` (2026-10-12)
 
 [indiekit-endpoint-activitypub](https://github.com/rmdes/indiekit-endpoint-activitypub) — ActivityPub federation endpoint for Indiekit
 <br>`fix(deps): update non-major dependencies to v2.4.7 (#37)` (2026-12-23)
-
-[dolibarr](https://github.com/rmdes/dolibarr) — Dolibarr ERP CRM is a modern software package to manage your company or foundati
-<br>`Merge pull request #44717 from Dolibarr/fix-36562-ldap-field` (2026-12-21)
 <!-- active_repos ends -->
 
 ### Recently Starred
 <!-- starred starts -->
+[getumbrel/murmur](https://github.com/getumbrel/murmur) — A beautiful home for your Hermes agents. Chat with them one at a time or all tog
+
 [anthropics/rattle](https://github.com/anthropics/rattle) — 
 
 [hoxxveny/rattle-litewait](https://github.com/hoxxveny/rattle-litewait) — Anthropic's Rattle, without the 32 GB of RAM. Prove your code is right on an ord
@@ -48,8 +50,6 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 [MyOwnDataCenter/Server](https://github.com/MyOwnDataCenter/Server) — 
 
 [andginja/spark.cu](https://github.com/andginja/spark.cu) — Bare-metal C++17 / CUDA 13 LLM inference engine for NVIDIA DGX Spark (GB10 sm_12
-
-[atakann/dgx-spark-recipes](https://github.com/atakann/dgx-spark-recipes) — Measured recipes for the NVIDIA DGX Spark, on one or two Sparks: LLM serving, im
 <!-- starred ends -->
 
 </td><td valign="top" width="50%">
