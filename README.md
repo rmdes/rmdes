@@ -11,14 +11,17 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 [indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
 <br>`fix(frontend): show focus and selected radios in forced colo` (2026-12-25)
 
+[rsc](https://github.com/rmdes/rsc) — RSC — Really Simple Conversations — is a feeds-native social timeline: people wh
+<br>`Merge branch 'feat/logicalstore-narrowing' — LogicalStore na` (2026-10-12)
+
+[indiekit-theme-eleventy](https://github.com/getindiekit/indiekit-theme-eleventy) — Eleventy theme for Indiekit: IndieWeb-ready, configurable from one JSON file, a 
+<br>`Merge pull request #11 from getindiekit/fix/search-dated-add` (2026-12-25)
+
 [indiekit-quickstart-demo](https://github.com/rmdes/indiekit-quickstart-demo) — The Indiekit quickstart's demo site, packaged for Cloudron
 <br>`Merge pull request #1 from rmdes/feat/three-looks` (2026-12-25)
 
 [indiekit-quickstart](https://github.com/getindiekit/indiekit-quickstart) — Indiekit and an Eleventy theme on any Docker host in five steps
 <br>`Merge pull request #7 from getindiekit/fix/theme-author-url` (2026-12-25)
-
-[indiekit-theme-eleventy](https://github.com/getindiekit/indiekit-theme-eleventy) — Eleventy theme for Indiekit: IndieWeb-ready, configurable from one JSON file, a 
-<br>`Merge pull request #10 from getindiekit/fix/author-url-defau` (2026-12-25)
 
 [indiekit-endpoint-microsub](https://github.com/rmdes/indiekit-endpoint-microsub) — Microsub endpoint for Indiekit
 <br>`fix: enforce Microsub token scopes and guard every redirect ` (2026-10-27)
@@ -28,9 +31,6 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 [indiekit](https://github.com/rmdes/indiekit) — The little Node.js server with all the parts needed to publish content to your p
 <br>`feat(frontend): add time zone input component` (2026-12-24)
-
-[bsky.rss](https://github.com/rmdes/bsky.rss) — A configurable RSS poster for Bluesky - fleet or standalone mode - actively bein
-<br>`chore(deps): Update dependency axios to v1.23.0 (#132)` (2026-12-24)
 <!-- active_repos ends -->
 
 ### Recently Starred
