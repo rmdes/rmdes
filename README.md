@@ -8,11 +8,11 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Active
 <!-- active_repos starts -->
-[indiekit-eleventy-theme](https://github.com/rmdes/indiekit-eleventy-theme) — Eleventy theme for Indiekit-powered IndieWeb blogs
-<br>`chore(deps): update dependency markdown-it to v15.2.0 (#91)` (2026-12-24)
-
 [indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
-<br>`feat(indiekit): show contributors on plug-in page` (2026-12-26)
+<br>`refactor: check collections against the Collection API` (2026-12-26)
+
+[indiekit-eleventy-theme](https://github.com/rmdes/indiekit-eleventy-theme) — Eleventy theme for Indiekit-powered IndieWeb blogs
+<br>`chore(deps): update non-major dependencies (#92)` (2026-12-26)
 
 [rsc](https://github.com/rmdes/rsc) — RSC — Really Simple Conversations — is a feeds-native social timeline: people wh
 <br>`Merge branch 'feat/logicalstore-narrowing' — LogicalStore na` (2026-10-12)
@@ -35,6 +35,8 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Starred
 <!-- starred starts -->
+[nezanuha/markdown-text-editor](https://github.com/nezanuha/markdown-text-editor) — A markdown editor that enhances your textarea instead of replacing it, so form s
+
 [getumbrel/murmur](https://github.com/getumbrel/murmur) — A beautiful home for your Hermes agents. Chat with them one at a time or all tog
 
 [anthropics/rattle](https://github.com/anthropics/rattle) — 
@@ -48,8 +50,6 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 [Enntity/sparkgov](https://github.com/Enntity/sparkgov) — Dynamic closed-loop GPU boost, power, and thermal governor for NVIDIA DGX Spark 
 
 [MyOwnDataCenter/Server](https://github.com/MyOwnDataCenter/Server) — 
-
-[andginja/spark.cu](https://github.com/andginja/spark.cu) — Bare-metal C++17 / CUDA 13 LLM inference engine for NVIDIA DGX Spark (GB10 sm_12
 <!-- starred ends -->
 
 </td><td valign="top" width="50%">
