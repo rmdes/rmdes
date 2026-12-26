@@ -9,7 +9,7 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 ### Recently Active
 <!-- active_repos starts -->
 [indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
-<br>`refactor: check collections against the Collection API` (2026-12-26)
+<br>`docs(frontend): update example of importing css from a depen` (2026-12-26)
 
 [indiekit-eleventy-theme](https://github.com/rmdes/indiekit-eleventy-theme) — Eleventy theme for Indiekit-powered IndieWeb blogs
 <br>`chore(deps): update non-major dependencies (#92)` (2026-12-26)
@@ -35,6 +35,8 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Starred
 <!-- starred starts -->
+[nexu-io/opentv](https://github.com/nexu-io/opentv) — 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion c
+
 [nezanuha/markdown-text-editor](https://github.com/nezanuha/markdown-text-editor) — A markdown editor that enhances your textarea instead of replacing it, so form s
 
 [getumbrel/murmur](https://github.com/getumbrel/murmur) — A beautiful home for your Hermes agents. Chat with them one at a time or all tog
@@ -48,8 +50,6 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 [canarytech-io/saarbar](https://github.com/canarytech-io/saarbar) — Self-hosted vulnerability intelligence: checks repository branches and SBOMs wit
 
 [Enntity/sparkgov](https://github.com/Enntity/sparkgov) — Dynamic closed-loop GPU boost, power, and thermal governor for NVIDIA DGX Spark 
-
-[MyOwnDataCenter/Server](https://github.com/MyOwnDataCenter/Server) — 
 <!-- starred ends -->
 
 </td><td valign="top" width="50%">
