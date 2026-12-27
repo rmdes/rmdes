@@ -8,33 +8,37 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Active
 <!-- active_repos starts -->
+[indiekit-endpoint-funkwhale](https://github.com/rmdes/indiekit-endpoint-funkwhale) — an indiekit plugin to display funkwhale data on indiekit + eleventy blog
+<br>`Merge pull request #3 from rmdes/fix/dashboard-error` (2026-12-27)
+
+[indiekit-endpoint-github](https://github.com/rmdes/indiekit-endpoint-github) — custom plugin to fetch data from Github for Indiekit
+<br>`Merge pull request #2 from rmdes/fix/dashboard-error` (2026-12-27)
+
+[indiekit-endpoint-youtube](https://github.com/rmdes/indiekit-endpoint-youtube) — YouTube channel endpoint for Indiekit - display latest videos and live streaming
+<br>`Merge pull request #1 from rmdes/feat/open-data` (2026-12-27)
+
+[indiekit-endpoint-lastfm](https://github.com/rmdes/indiekit-endpoint-lastfm) — Last.fm scrobble and listening activity endpoint for Indiekit
+<br>`Merge pull request #1 from rmdes/feat/open-data` (2026-12-27)
+
+[indiekit-cloudron](https://github.com/rmdes/indiekit-cloudron) — Indiekit deployment for Cloudron with IndieWeb-native Eleventy theme
+<br>`Merge pull request #5 from rmdes/docs/startup-gate-lastfm` (2026-12-27)
+
 [indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
 <br>`docs(frontend): explain physical padding for safe area inset` (2026-12-27)
 
-[bsky.rss](https://github.com/rmdes/bsky.rss) — A configurable RSS poster for Bluesky - fleet or standalone mode - actively bein
-<br>`chore(deps): Update dependency axios to v1.23.0 (#132)` (2026-12-24)
+[indiekit-endpoint-cv](https://github.com/rmdes/indiekit-endpoint-cv) — CV/Resume editor endpoint for Indiekit. Manage work experience, projects, skills
+<br>`Merge pull request #2 from rmdes/feat/open-data` (2026-12-27)
 
-[indiekit-eleventy-theme](https://github.com/rmdes/indiekit-eleventy-theme) — Eleventy theme for Indiekit-powered IndieWeb blogs
-<br>`chore(deps): update non-major dependencies (#92)` (2026-12-26)
-
-[rsc](https://github.com/rmdes/rsc) — RSC — Really Simple Conversations — is a feeds-native social timeline: people wh
-<br>`Merge branch 'feat/logicalstore-narrowing' — LogicalStore na` (2026-10-12)
-
-[indiekit-theme-eleventy](https://github.com/getindiekit/indiekit-theme-eleventy) — Eleventy theme for Indiekit: IndieWeb-ready, configurable from one JSON file, a 
-<br>`Merge pull request #11 from getindiekit/fix/search-dated-add` (2026-12-25)
-
-[indiekit-quickstart-demo](https://github.com/rmdes/indiekit-quickstart-demo) — The Indiekit quickstart's demo site, packaged for Cloudron
-<br>`Merge pull request #1 from rmdes/feat/three-looks` (2026-12-25)
-
-[indiekit-quickstart](https://github.com/getindiekit/indiekit-quickstart) — Indiekit and an Eleventy theme on any Docker host in five steps
-<br>`Merge pull request #7 from getindiekit/fix/theme-author-url` (2026-12-25)
-
-[indiekit-endpoint-microsub](https://github.com/rmdes/indiekit-endpoint-microsub) — Microsub endpoint for Indiekit
-<br>`fix: enforce Microsub token scopes and guard every redirect ` (2026-10-27)
+[indiekit-endpoint-readlater](https://github.com/rmdes/indiekit-endpoint-readlater) — Read It Later endpoint for Indiekit. Save URLs from any context for later consum
+<br>`Merge pull request #1 from rmdes/feat/open-data` (2026-12-27)
 <!-- active_repos ends -->
 
 ### Recently Starred
 <!-- starred starts -->
+[samyin999/busy-clawd](https://github.com/samyin999/busy-clawd) — A small Clawd on the Claude desktop app's message box who acts out what Claude i
+
+[alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) — Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS runni
+
 [Korben00/ableton-producer-skills](https://github.com/Korben00/ableton-producer-skills) — Claude Code skills toolkit to help music producers compose, arrange, reharmonize
 
 [Korben00/cloudflare-live-readers](https://github.com/Korben00/cloudflare-live-readers) — Real-time on-site reader counter from Cloudflare edge analytics. No cookies, no 
@@ -46,29 +50,25 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 [getumbrel/murmur](https://github.com/getumbrel/murmur) — A beautiful home for your Hermes agents. Chat with them one at a time or all tog
 
 [anthropics/rattle](https://github.com/anthropics/rattle) — 
-
-[hoxxveny/rattle-litewait](https://github.com/hoxxveny/rattle-litewait) — Anthropic's Rattle, without the 32 GB of RAM. Prove your code is right on an ord
-
-[metraflaxtech-png/branchweft](https://github.com/metraflaxtech-png/branchweft) — Review only what changed since your last pull request review. Inspect branch his
 <!-- starred ends -->
 
 </td><td valign="top" width="50%">
 
 ### Blog
 <!-- blog starts -->
-[« Affaires sensibles » consacre un numéro à l’affaire OKC oubliée de la Justice Française](https://rmendes.net/bookmarks/2026/11/13/affaires-sensibles-consacre-un-numero/) - 2026-11-13
+
 <!-- blog ends -->
 More on [rmendes.net](https://rmendes.net/)
 
 ### Deployments
 <!-- pipelines starts -->
-[![Cloudron](https://github.com/rmdes/indiekit-cloudron/actions/workflows/build-image.yml/badge.svg)](https://github.com/rmdes/indiekit-cloudron/actions/runs/50823001498)
+[![Cloudron](https://github.com/rmdes/indiekit-cloudron/actions/workflows/build-image.yml/badge.svg)](https://github.com/rmdes/indiekit-cloudron/actions/runs/52128488370)
 **Cloudron** — Production deployment at rmendes.net
-Last build: `fix(make): build with docker build + push, cloudron build is` (2026-12-21, 1m 55s)
+Last build: `Merge pull request #5 from rmdes/docs/startup-gate-lastfm` (2026-12-27, 1m 46s)
 
-[![Docker Compose](https://github.com/rmdes/indiekit-deploy/actions/workflows/build-images.yml/badge.svg)](https://github.com/rmdes/indiekit-deploy/actions/runs/38162515476)
+[![Docker Compose](https://github.com/rmdes/indiekit-deploy/actions/workflows/build-images.yml/badge.svg)](https://github.com/rmdes/indiekit-deploy/actions/runs/52107515355)
 **Docker Compose** — Standalone server deployment
-Last build: `chore: pin endpoint-posts ^1.3.0 and frontend ^1.0.0-beta.59` (2026-10-11, 3m 57s)
+Last build: `Merge pull request #1 from rmdes/docs/podroll-without-freshr` (2026-12-27, 4m 32s)
 <!-- pipelines ends -->
 
 ### npm Downloads
