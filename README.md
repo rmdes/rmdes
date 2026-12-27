@@ -8,29 +8,29 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Active
 <!-- active_repos starts -->
-[indiekit-endpoint-funkwhale](https://github.com/rmdes/indiekit-endpoint-funkwhale) — an indiekit plugin to display funkwhale data on indiekit + eleventy blog
-<br>`Merge pull request #3 from rmdes/fix/dashboard-error` (2026-12-27)
-
-[indiekit-endpoint-github](https://github.com/rmdes/indiekit-endpoint-github) — custom plugin to fetch data from Github for Indiekit
-<br>`Merge pull request #2 from rmdes/fix/dashboard-error` (2026-12-27)
-
-[indiekit-endpoint-youtube](https://github.com/rmdes/indiekit-endpoint-youtube) — YouTube channel endpoint for Indiekit - display latest videos and live streaming
-<br>`Merge pull request #1 from rmdes/feat/open-data` (2026-12-27)
-
-[indiekit-endpoint-lastfm](https://github.com/rmdes/indiekit-endpoint-lastfm) — Last.fm scrobble and listening activity endpoint for Indiekit
-<br>`Merge pull request #1 from rmdes/feat/open-data` (2026-12-27)
-
-[indiekit-cloudron](https://github.com/rmdes/indiekit-cloudron) — Indiekit deployment for Cloudron with IndieWeb-native Eleventy theme
-<br>`Merge pull request #5 from rmdes/docs/startup-gate-lastfm` (2026-12-27)
+[bsky.rss](https://github.com/rmdes/bsky.rss) — A configurable RSS poster for Bluesky - fleet or standalone mode - actively bein
+<br>`chore(deps): Update dependency html-entities to v2.6.2 (#133` (2026-12-27)
 
 [indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
 <br>`docs(frontend): explain physical padding for safe area inset` (2026-12-27)
 
-[indiekit-endpoint-cv](https://github.com/rmdes/indiekit-endpoint-cv) — CV/Resume editor endpoint for Indiekit. Manage work experience, projects, skills
-<br>`Merge pull request #2 from rmdes/feat/open-data` (2026-12-27)
+[indiekit-cloudron](https://github.com/rmdes/indiekit-cloudron) — Indiekit deployment for Cloudron with IndieWeb-native Eleventy theme
+<br>`Merge pull request #7 from rmdes/docs/startup-gate-webmentio` (2026-12-27)
 
-[indiekit-endpoint-readlater](https://github.com/rmdes/indiekit-endpoint-readlater) — Read It Later endpoint for Indiekit. Save URLs from any context for later consum
-<br>`Merge pull request #1 from rmdes/feat/open-data` (2026-12-27)
+[indiekit-endpoint-webmention-io](https://github.com/rmdes/indiekit-endpoint-webmention-io) — Indiekit webmention moderation plugin with MongoDB cache, blocklist, and privacy
+<br>`Merge pull request #2 from rmdes/feat/safe-sync` (2026-12-27)
+
+[indiekit-deploy](https://github.com/rmdes/indiekit-deploy) — Docker Compose + Ansible deployment for Indiekit (IndieWeb server + Eleventy sta
+<br>`Merge pull request #2 from rmdes/linkedin-one-plugin` (2026-12-27)
+
+[indiekit-plugin-registry](https://github.com/rmdes/indiekit-plugin-registry) — Shared plugin catalog for indiekit-cloudron and indiekit-deploy
+<br>`fix: leave endpoint-cv at ^1.1.4` (2026-12-21)
+
+[indiekit-endpoint-linkedin](https://github.com/rmdes/indiekit-endpoint-linkedin) — LinkedIn OAuth 2.0 endpoint for Indiekit — handles token acquisition through the
+<br>`Merge pull request #1 from rmdes/docs/retire` (2026-12-27)
+
+[indiekit-syndicator-linkedin](https://github.com/rmdes/indiekit-syndicator-linkedin) — LinkedIn syndicator for Indiekit, supporting notes and articles
+<br>`Merge pull request #1 from rmdes/feat/include-login` (2026-12-27)
 <!-- active_repos ends -->
 
 ### Recently Starred
@@ -62,13 +62,13 @@ More on [rmendes.net](https://rmendes.net/)
 
 ### Deployments
 <!-- pipelines starts -->
-[![Cloudron](https://github.com/rmdes/indiekit-cloudron/actions/workflows/build-image.yml/badge.svg)](https://github.com/rmdes/indiekit-cloudron/actions/runs/52128488370)
+[![Cloudron](https://github.com/rmdes/indiekit-cloudron/actions/workflows/build-image.yml/badge.svg)](https://github.com/rmdes/indiekit-cloudron/actions/runs/52162482112)
 **Cloudron** — Production deployment at rmendes.net
-Last build: `Merge pull request #5 from rmdes/docs/startup-gate-lastfm` (2026-12-27, 1m 46s)
+Last build: `Merge pull request #7 from rmdes/docs/startup-gate-webmentio` (2026-12-27, 2m 18s)
 
-[![Docker Compose](https://github.com/rmdes/indiekit-deploy/actions/workflows/build-images.yml/badge.svg)](https://github.com/rmdes/indiekit-deploy/actions/runs/52107515355)
+[![Docker Compose](https://github.com/rmdes/indiekit-deploy/actions/workflows/build-images.yml/badge.svg)](https://github.com/rmdes/indiekit-deploy/actions/runs/52154239180)
 **Docker Compose** — Standalone server deployment
-Last build: `Merge pull request #1 from rmdes/docs/podroll-without-freshr` (2026-12-27, 4m 32s)
+Last build: `Merge pull request #2 from rmdes/linkedin-one-plugin` (2026-12-27, 3m 39s)
 <!-- pipelines ends -->
 
 ### npm Downloads
