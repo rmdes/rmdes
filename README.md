@@ -8,48 +8,48 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Active
 <!-- active_repos starts -->
-[bsky.rss](https://github.com/rmdes/bsky.rss) — A configurable RSS poster for Bluesky - fleet or standalone mode - actively bein
-<br>`chore(deps): Update dependency html-entities to v2.6.2 (#133` (2026-12-27)
-
 [indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
-<br>`docs(frontend): explain physical padding for safe area inset` (2026-12-27)
+<br>`fix(endpoint-posts): show post properties in same order as c` (2026-12-28)
 
-[indiekit-cloudron](https://github.com/rmdes/indiekit-cloudron) — Indiekit deployment for Cloudron with IndieWeb-native Eleventy theme
-<br>`Merge pull request #7 from rmdes/docs/startup-gate-webmentio` (2026-12-27)
+[indiekit-eleventy-theme](https://github.com/rmdes/indiekit-eleventy-theme) — Eleventy theme for Indiekit-powered IndieWeb blogs
+<br>`Merge pull request #94 from rmdes/fix/comments-sign-out` (2026-12-28)
 
-[indiekit-endpoint-webmention-io](https://github.com/rmdes/indiekit-endpoint-webmention-io) — Indiekit webmention moderation plugin with MongoDB cache, blocklist, and privacy
-<br>`Merge pull request #2 from rmdes/feat/safe-sync` (2026-12-27)
+[indiekit-endpoint-comments](https://github.com/rmdes/indiekit-endpoint-comments) — Comment endpoint for Indiekit — IndieAuth/RelMeAuth-based comment system with ad
+<br>`Merge pull request #2 from rmdes/feat/any-indiekit` (2026-12-28)
 
-[indiekit-deploy](https://github.com/rmdes/indiekit-deploy) — Docker Compose + Ansible deployment for Indiekit (IndieWeb server + Eleventy sta
-<br>`Merge pull request #2 from rmdes/linkedin-one-plugin` (2026-12-27)
+[smoke-tests](https://github.com/getindiekit/smoke-tests) — 
+<br>`ci: build the jekyll starter on Ruby 3.4` (2026-12-28)
 
-[indiekit-plugin-registry](https://github.com/rmdes/indiekit-plugin-registry) — Shared plugin catalog for indiekit-cloudron and indiekit-deploy
-<br>`fix: leave endpoint-cv at ^1.1.4` (2026-12-21)
+[jekyll-starter](https://github.com/getindiekit/jekyll-starter) — Indiekit + Jekyll starter: publish a post and it resolves at the URL Indiekit re
+<br>`fix: declare bigdecimal so the site builds on Ruby 3.4` (2026-12-28)
 
-[indiekit-endpoint-linkedin](https://github.com/rmdes/indiekit-endpoint-linkedin) — LinkedIn OAuth 2.0 endpoint for Indiekit — handles token acquisition through the
-<br>`Merge pull request #1 from rmdes/docs/retire` (2026-12-27)
+[hugo-starter](https://github.com/getindiekit/hugo-starter) — Indiekit + Hugo starter: publish a post and it resolves at the URL Indiekit repo
+<br>`test: move the smoke test to getindiekit/smoke-tests` (2026-12-28)
 
-[indiekit-syndicator-linkedin](https://github.com/rmdes/indiekit-syndicator-linkedin) — LinkedIn syndicator for Indiekit, supporting notes and articles
-<br>`Merge pull request #1 from rmdes/feat/include-login` (2026-12-27)
+[eleventy-starter](https://github.com/getindiekit/eleventy-starter) — Indiekit + Eleventy starter: publish a post and it resolves at the URL Indiekit 
+<br>`test: move the smoke test to getindiekit/smoke-tests` (2026-12-28)
+
+[indiekit-endpoint-conversations](https://github.com/rmdes/indiekit-endpoint-conversations) — Conversation aggregation endpoint for Indiekit - unified cross-protocol conversa
+<br>`Merge pull request #3 from rmdes/feat/any-account` (2026-12-28)
 <!-- active_repos ends -->
 
 ### Recently Starred
 <!-- starred starts -->
-[samyin999/busy-clawd](https://github.com/samyin999/busy-clawd) — A small Clawd on the Claude desktop app's message box who acts out what Claude i
+[seekr-osint/seekr](https://github.com/seekr-osint/seekr) — A multi-purpose OSINT toolkit with a neat web-interface.
 
-[alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) — Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS runni
+[mattpocock/sandcastle](https://github.com/mattpocock/sandcastle) — Orchestrate sandboxed coding agents in TypeScript with sandcastle.run()
 
-[Korben00/ableton-producer-skills](https://github.com/Korben00/ableton-producer-skills) — Claude Code skills toolkit to help music producers compose, arrange, reharmonize
+[tabler/tabler-icons](https://github.com/tabler/tabler-icons) — A set of over 7000 free MIT-licensed high-quality SVG icons for you to use in yo
 
-[Korben00/cloudflare-live-readers](https://github.com/Korben00/cloudflare-live-readers) — Real-time on-site reader counter from Cloudflare edge analytics. No cookies, no 
+[paperclipai/paperclip](https://github.com/paperclipai/paperclip) — The open-source app everyone uses to manage agents at work
 
-[nexu-io/opentv](https://github.com/nexu-io/opentv) — 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion c
+[meta/astryx](https://github.com/meta/astryx) — An open source design system that's fully customizable and agent ready
 
-[nezanuha/markdown-text-editor](https://github.com/nezanuha/markdown-text-editor) — A markdown editor that enhances your textarea instead of replacing it, so form s
+[LodyAI/Lody](https://github.com/LodyAI/Lody) — Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP cod
 
-[getumbrel/murmur](https://github.com/getumbrel/murmur) — A beautiful home for your Hermes agents. Chat with them one at a time or all tog
+[anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) — 
 
-[anthropics/rattle](https://github.com/anthropics/rattle) — 
+[typeorm/typeorm](https://github.com/typeorm/typeorm) — TypeScript & JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB, S
 <!-- starred ends -->
 
 </td><td valign="top" width="50%">
@@ -62,9 +62,9 @@ More on [rmendes.net](https://rmendes.net/)
 
 ### Deployments
 <!-- pipelines starts -->
-[![Cloudron](https://github.com/rmdes/indiekit-cloudron/actions/workflows/build-image.yml/badge.svg)](https://github.com/rmdes/indiekit-cloudron/actions/runs/52162482112)
+[![Cloudron](https://github.com/rmdes/indiekit-cloudron/actions/workflows/build-image.yml/badge.svg)](https://github.com/rmdes/indiekit-cloudron/actions/runs/52181287646)
 **Cloudron** — Production deployment at rmendes.net
-Last build: `Merge pull request #7 from rmdes/docs/startup-gate-webmentio` (2026-12-27, 2m 18s)
+Last build: `Merge pull request #8 from rmdes/chore/registry-linkedin` (2026-12-27, 2m 23s)
 
 [![Docker Compose](https://github.com/rmdes/indiekit-deploy/actions/workflows/build-images.yml/badge.svg)](https://github.com/rmdes/indiekit-deploy/actions/runs/52154239180)
 **Docker Compose** — Standalone server deployment
