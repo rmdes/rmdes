@@ -8,33 +8,41 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Active
 <!-- active_repos starts -->
-[bsky.rss](https://github.com/rmdes/bsky.rss) — A configurable RSS poster for Bluesky - fleet or standalone mode - actively bein
-<br>`chore(deps): Update jimp to v2.4.0 (#134)` (2026-12-28)
-
-[indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
-<br>`fix(endpoint-micropub): accept updates that only delete prop` (2026-12-28)
+[indiekit-endpoint-donation](https://github.com/rmdes/indiekit-endpoint-donation) — Stripe-backed donation endpoint for Indiekit — campaigns from Stripe Products, d
+<br>`Merge pull request #3 from rmdes/fix/collections-before-firs` (2026-12-28)
 
 [indiekit-eleventy-theme](https://github.com/rmdes/indiekit-eleventy-theme) — Eleventy theme for Indiekit-powered IndieWeb blogs
-<br>`Merge pull request #94 from rmdes/fix/comments-sign-out` (2026-12-28)
+<br>`Merge pull request #99 from rmdes/chore/retire-startup-gate` (2026-12-28)
 
-[indiekit-endpoint-comments](https://github.com/rmdes/indiekit-endpoint-comments) — Comment endpoint for Indiekit — IndieAuth/RelMeAuth-based comment system with ad
-<br>`Merge pull request #2 from rmdes/feat/any-indiekit` (2026-12-28)
+[indiekit-quickstart](https://github.com/getindiekit/indiekit-quickstart) — Indiekit and an Eleventy theme on any Docker host in five steps
+<br>`Merge pull request #14 from getindiekit/feat/extra-webmentio` (2026-12-28)
 
-[smoke-tests](https://github.com/getindiekit/smoke-tests) — 
-<br>`ci: build the jekyll starter on Ruby 3.4` (2026-12-28)
+[indiekit-cloudron](https://github.com/rmdes/indiekit-cloudron) — Indiekit deployment for Cloudron with IndieWeb-native Eleventy theme
+<br>`Merge pull request #12 from rmdes/chore/retire-startup-gate` (2026-12-28)
 
-[jekyll-starter](https://github.com/getindiekit/jekyll-starter) — Indiekit + Jekyll starter: publish a post and it resolves at the URL Indiekit re
-<br>`fix: declare bigdecimal so the site builds on Ruby 3.4` (2026-12-28)
+[indiekit-plugin-registry](https://github.com/rmdes/indiekit-plugin-registry) — Shared plugin catalog for indiekit-cloudron and indiekit-deploy
+<br>`Merge pull request #3 from rmdes/chore/retire-startup-gate` (2026-12-28)
 
-[hugo-starter](https://github.com/getindiekit/hugo-starter) — Indiekit + Hugo starter: publish a post and it resolves at the URL Indiekit repo
-<br>`test: move the smoke test to getindiekit/smoke-tests` (2026-12-28)
+[indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
+<br>`refactor(frontend): reduce container padding for smaller vie` (2026-12-28)
 
-[eleventy-starter](https://github.com/getindiekit/eleventy-starter) — Indiekit + Eleventy starter: publish a post and it resolves at the URL Indiekit 
-<br>`test: move the smoke test to getindiekit/smoke-tests` (2026-12-28)
+[indiekit-endpoint-webmention-sender](https://github.com/rmdes/indiekit-endpoint-webmention-sender) — Webmention sender endpoint for Indiekit. Automatically discovers and sends webme
+<br>`Merge pull request #2 from rmdes/fix/collections-before-firs` (2026-12-28)
+
+[indiekit-endpoint-lastfm](https://github.com/rmdes/indiekit-endpoint-lastfm) — Last.fm scrobble and listening activity endpoint for Indiekit
+<br>`Merge pull request #3 from rmdes/fix/collections-before-firs` (2026-12-28)
 <!-- active_repos ends -->
 
 ### Recently Starred
 <!-- starred starts -->
+[LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) — 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯
+
+[MiaAI-Lab/NemoChonk-Engine](https://github.com/MiaAI-Lab/NemoChonk-Engine) — Run NemoChonk Nano and Flash on your Sparks or RTX PRO 6000
+
+[ni-c/ntfy-mcp](https://github.com/ni-c/ntfy-mcp) — MCP server for ntfy: publish notifications, read cached messages, manage users a
+
+[AlohaSocial/social](https://github.com/AlohaSocial/social) — 🎉 Social can be used for work, or to connect to the fediverse!
+
 [seekr-osint/seekr](https://github.com/seekr-osint/seekr) — A multi-purpose OSINT toolkit with a neat web-interface.
 
 [mattpocock/sandcastle](https://github.com/mattpocock/sandcastle) — Orchestrate sandboxed coding agents in TypeScript with sandcastle.run()
@@ -42,14 +50,6 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 [tabler/tabler-icons](https://github.com/tabler/tabler-icons) — A set of over 7000 free MIT-licensed high-quality SVG icons for you to use in yo
 
 [paperclipai/paperclip](https://github.com/paperclipai/paperclip) — The open-source app everyone uses to manage agents at work
-
-[meta/astryx](https://github.com/meta/astryx) — An open source design system that's fully customizable and agent ready
-
-[LodyAI/Lody](https://github.com/LodyAI/Lody) — Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP cod
-
-[anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) — 
-
-[typeorm/typeorm](https://github.com/typeorm/typeorm) — TypeScript & JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB, S
 <!-- starred ends -->
 
 </td><td valign="top" width="50%">
@@ -62,9 +62,9 @@ More on [rmendes.net](https://rmendes.net/)
 
 ### Deployments
 <!-- pipelines starts -->
-[![Cloudron](https://github.com/rmdes/indiekit-cloudron/actions/workflows/build-image.yml/badge.svg)](https://github.com/rmdes/indiekit-cloudron/actions/runs/52181287646)
+[![Cloudron](https://github.com/rmdes/indiekit-cloudron/actions/workflows/build-image.yml/badge.svg)](https://github.com/rmdes/indiekit-cloudron/actions/runs/52373055980)
 **Cloudron** — Production deployment at rmendes.net
-Last build: `Merge pull request #8 from rmdes/chore/registry-linkedin` (2026-12-27, 2m 23s)
+Last build: `Merge pull request #12 from rmdes/chore/retire-startup-gate` (2026-12-28, 2m 9s)
 
 [![Docker Compose](https://github.com/rmdes/indiekit-deploy/actions/workflows/build-images.yml/badge.svg)](https://github.com/rmdes/indiekit-deploy/actions/runs/52154239180)
 **Docker Compose** — Standalone server deployment
