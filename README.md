@@ -8,33 +8,35 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Active
 <!-- active_repos starts -->
-[indiekit-theme-eleventy](https://github.com/getindiekit/indiekit-theme-eleventy) — Eleventy theme for Indiekit: IndieWeb-ready, configurable from one JSON file, a 
-<br>`Merge pull request #16 from getindiekit/feat/channel` (2026-12-28)
-
-[indiekit-endpoint-conversations](https://github.com/rmdes/indiekit-endpoint-conversations) — Conversation aggregation endpoint for Indiekit - unified cross-protocol conversa
-<br>`Merge pull request #5 from rmdes/feat/responses` (2026-12-29)
-
-[indiekit-eleventy-theme](https://github.com/rmdes/indiekit-eleventy-theme) — Eleventy theme for Indiekit-powered IndieWeb blogs
-<br>`Merge pull request #100 from rmdes/renovate/major-fontsource` (2026-12-29)
-
 [rsc](https://github.com/rmdes/rsc) — RSC — Really Simple Conversations — is a feeds-native social timeline: people wh
-<br>`fix: whole comics on cards, readable titles from feeds that ` (2026-12-29)
+<br>`docs: three corrections from the final review` (2026-12-29)
 
-[indiekit-quickstart-demo](https://github.com/rmdes/indiekit-quickstart-demo) — The Indiekit quickstart's demo site, packaged for Cloudron
-<br>`Merge pull request #2 from rmdes/feat/extras` (2026-12-29)
+[newsdiff](https://github.com/rmdes/newsdiff) — Monitor RSS feeds for article changes and display visual diffs
+<br>`fix: WebSub signatures, admin protection, off-feed re-checks` (2026-12-29)
 
-[bsky.rss](https://github.com/rmdes/bsky.rss) — A configurable RSS poster for Bluesky - fleet or standalone mode - actively bein
-<br>`chore(release): 2.19.3 (sharper link-card images) (#138)` (2026-12-28)
+[newsdiff-deploy](https://github.com/rmdes/newsdiff-deploy) — Docker Compose deployment for NewsDiff — self-hosted news article diff tracker
+<br>`chore: bump newsdiff to c700e71; admin password, client addr` (2026-12-29)
 
 [indiekit-quickstart](https://github.com/getindiekit/indiekit-quickstart) — Indiekit and an Eleventy theme on any Docker host in five steps
-<br>`Merge pull request #15 from getindiekit/chore/latest-extras` (2026-12-28)
+<br>`Merge pull request #20 from getindiekit/feat/linkedin` (2026-12-29)
 
 [indiekit-cloudron](https://github.com/rmdes/indiekit-cloudron) — Indiekit deployment for Cloudron with IndieWeb-native Eleventy theme
-<br>`Merge pull request #14 from rmdes/chore/registry-latest-2` (2026-12-28)
+<br>`Update the plugin registry: linkedin 1.2.0` (2026-12-29)
+
+[indiekit-plugin-registry](https://github.com/rmdes/indiekit-plugin-registry) — Shared plugin catalog for indiekit-cloudron and indiekit-deploy
+<br>`Merge pull request #9 from rmdes/chore/linkedin-1.2.0` (2026-12-29)
+
+[indiekit-syndicator-linkedin](https://github.com/rmdes/indiekit-syndicator-linkedin) — LinkedIn syndicator for Indiekit, supporting notes and articles
+<br>`Merge pull request #3 from rmdes/fix/no-jsdom` (2026-12-29)
+
+[cloudron-newsdiff](https://github.com/rmdes/cloudron-newsdiff) — Cloudron packaging for NewsDiff — news article diff tracker
+<br>`chore: bump newsdiff to c700e71 (signatures, admin protectio` (2026-12-29)
 <!-- active_repos ends -->
 
 ### Recently Starred
 <!-- starred starts -->
+[Aryan-Techie/phonebox-dekko](https://github.com/Aryan-Techie/phonebox-dekko) — Your old phone has a new job: Dekko turns an iPhone, iPad or Android phone into 
+
 [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) — 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯
 
 [MiaAI-Lab/NemoChonk-Engine](https://github.com/MiaAI-Lab/NemoChonk-Engine) — Run NemoChonk Nano and Flash on your Sparks or RTX PRO 6000
@@ -48,8 +50,6 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 [mattpocock/sandcastle](https://github.com/mattpocock/sandcastle) — Orchestrate sandboxed coding agents in TypeScript with sandcastle.run()
 
 [tabler/tabler-icons](https://github.com/tabler/tabler-icons) — A set of over 7000 free MIT-licensed high-quality SVG icons for you to use in yo
-
-[paperclipai/paperclip](https://github.com/paperclipai/paperclip) — The open-source app everyone uses to manage agents at work
 <!-- starred ends -->
 
 </td><td valign="top" width="50%">
@@ -62,9 +62,9 @@ More on [rmendes.net](https://rmendes.net/)
 
 ### Deployments
 <!-- pipelines starts -->
-[![Cloudron](https://github.com/rmdes/indiekit-cloudron/actions/workflows/build-image.yml/badge.svg)](https://github.com/rmdes/indiekit-cloudron/actions/runs/52409230385)
+[![Cloudron](https://github.com/rmdes/indiekit-cloudron/actions/workflows/build-image.yml/badge.svg)](https://github.com/rmdes/indiekit-cloudron/actions/runs/52578860810)
 **Cloudron** — Production deployment at rmendes.net
-Last build: `Merge pull request #14 from rmdes/chore/registry-latest-2` (2026-12-28, 2m 12s)
+Last build: `Update the plugin registry: linkedin 1.2.0` (2026-12-29, 2m 45s)
 
 [![Docker Compose](https://github.com/rmdes/indiekit-deploy/actions/workflows/build-images.yml/badge.svg)](https://github.com/rmdes/indiekit-deploy/actions/runs/52154239180)
 **Docker Compose** — Standalone server deployment
