@@ -8,29 +8,29 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Active
 <!-- active_repos starts -->
+[bsky.rss](https://github.com/rmdes/bsky.rss) — A configurable RSS poster for Bluesky - fleet or standalone mode - actively bein
+<br>`chore(release): 2.19.3 (sharper link-card images) (#138)` (2026-12-28)
+
+[indiekit-quickstart](https://github.com/getindiekit/indiekit-quickstart) — Indiekit and an Eleventy theme on any Docker host in five steps
+<br>`Merge pull request #15 from getindiekit/chore/latest-extras` (2026-12-28)
+
+[indiekit-cloudron](https://github.com/rmdes/indiekit-cloudron) — Indiekit deployment for Cloudron with IndieWeb-native Eleventy theme
+<br>`Merge pull request #14 from rmdes/chore/registry-latest-2` (2026-12-28)
+
+[indiekit-plugin-registry](https://github.com/rmdes/indiekit-plugin-registry) — Shared plugin catalog for indiekit-cloudron and indiekit-deploy
+<br>`Merge pull request #5 from rmdes/chore/latest-versions-2` (2026-12-28)
+
+[indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
+<br>`feat(frontend): remove easymde` (2026-12-28)
+
 [indiekit-endpoint-donation](https://github.com/rmdes/indiekit-endpoint-donation) — Stripe-backed donation endpoint for Indiekit — campaigns from Stripe Products, d
-<br>`Merge pull request #3 from rmdes/fix/collections-before-firs` (2026-12-28)
+<br>`ci: publish to npm via trusted publishing (OIDC)` (2026-12-28)
 
 [indiekit-eleventy-theme](https://github.com/rmdes/indiekit-eleventy-theme) — Eleventy theme for Indiekit-powered IndieWeb blogs
 <br>`Merge pull request #99 from rmdes/chore/retire-startup-gate` (2026-12-28)
 
-[indiekit-quickstart](https://github.com/getindiekit/indiekit-quickstart) — Indiekit and an Eleventy theme on any Docker host in five steps
-<br>`Merge pull request #14 from getindiekit/feat/extra-webmentio` (2026-12-28)
-
-[indiekit-cloudron](https://github.com/rmdes/indiekit-cloudron) — Indiekit deployment for Cloudron with IndieWeb-native Eleventy theme
-<br>`Merge pull request #12 from rmdes/chore/retire-startup-gate` (2026-12-28)
-
-[indiekit-plugin-registry](https://github.com/rmdes/indiekit-plugin-registry) — Shared plugin catalog for indiekit-cloudron and indiekit-deploy
-<br>`Merge pull request #3 from rmdes/chore/retire-startup-gate` (2026-12-28)
-
-[indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
-<br>`refactor(frontend): reduce container padding for smaller vie` (2026-12-28)
-
 [indiekit-endpoint-webmention-sender](https://github.com/rmdes/indiekit-endpoint-webmention-sender) — Webmention sender endpoint for Indiekit. Automatically discovers and sends webme
 <br>`Merge pull request #2 from rmdes/fix/collections-before-firs` (2026-12-28)
-
-[indiekit-endpoint-lastfm](https://github.com/rmdes/indiekit-endpoint-lastfm) — Last.fm scrobble and listening activity endpoint for Indiekit
-<br>`Merge pull request #3 from rmdes/fix/collections-before-firs` (2026-12-28)
 <!-- active_repos ends -->
 
 ### Recently Starred
@@ -62,9 +62,9 @@ More on [rmendes.net](https://rmendes.net/)
 
 ### Deployments
 <!-- pipelines starts -->
-[![Cloudron](https://github.com/rmdes/indiekit-cloudron/actions/workflows/build-image.yml/badge.svg)](https://github.com/rmdes/indiekit-cloudron/actions/runs/52373055980)
+[![Cloudron](https://github.com/rmdes/indiekit-cloudron/actions/workflows/build-image.yml/badge.svg)](https://github.com/rmdes/indiekit-cloudron/actions/runs/52409230385)
 **Cloudron** — Production deployment at rmendes.net
-Last build: `Merge pull request #12 from rmdes/chore/retire-startup-gate` (2026-12-28, 2m 9s)
+Last build: `Merge pull request #14 from rmdes/chore/registry-latest-2` (2026-12-28, 2m 12s)
 
 [![Docker Compose](https://github.com/rmdes/indiekit-deploy/actions/workflows/build-images.yml/badge.svg)](https://github.com/rmdes/indiekit-deploy/actions/runs/52154239180)
 **Docker Compose** — Standalone server deployment
