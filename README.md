@@ -8,29 +8,29 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Active
 <!-- active_repos starts -->
+[indiekit-eleventy-theme](https://github.com/rmdes/indiekit-eleventy-theme) — Eleventy theme for Indiekit-powered IndieWeb blogs
+<br>`chore(deps): remove two unused packages (#111)` (2026-12-30)
+
+[rsc](https://github.com/rmdes/rsc) — RSC — Really Simple Conversations — is a feeds-native social timeline: people wh
+<br>`fix(core): only a whole card is copied for another post` (2026-12-30)
+
+[newsdiff](https://github.com/rmdes/newsdiff) — Monitor RSS feeds for article changes and display visual diffs
+<br>`fix(diff-view): show the change, not the whole article (#4)` (2026-12-30)
+
+[newsdiff-deploy](https://github.com/rmdes/newsdiff-deploy) — Docker Compose deployment for NewsDiff — self-hosted news article diff tracker
+<br>`chore: bump newsdiff to c616118 (folded diff view, stamps un` (2026-12-30)
+
+[cloudron-newsdiff](https://github.com/rmdes/cloudron-newsdiff) — Cloudron packaging for NewsDiff — news article diff tracker
+<br>`chore: bump newsdiff to c616118 (folded diff view, stamps un` (2026-12-30)
+
+[indiekit-quickstart](https://github.com/getindiekit/indiekit-quickstart) — Indiekit and an Eleventy theme on any Docker host in five steps
+<br>`Merge pull request #24 from getindiekit/docs/node-needed` (2026-12-30)
+
 [indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
 <br>`chore: update dependencies` (2026-12-29)
 
 [indiekit-cloudron](https://github.com/rmdes/indiekit-cloudron) — Indiekit deployment for Cloudron with IndieWeb-native Eleventy theme
-<br>`Merge pull request #23 from rmdes/chore/theme-og-names` (2026-12-30)
-
-[indiekit-eleventy-theme](https://github.com/rmdes/indiekit-eleventy-theme) — Eleventy theme for Indiekit-powered IndieWeb blogs
-<br>`Merge pull request #109 from rmdes/fix/og-dated-folders` (2026-12-30)
-
-[rsc](https://github.com/rmdes/rsc) — RSC — Really Simple Conversations — is a feeds-native social timeline: people wh
-<br>`fix(core): one feed for everybody who follows it, also by th` (2026-12-30)
-
-[indiekit-quickstart-demo](https://github.com/rmdes/indiekit-quickstart-demo) — The Indiekit quickstart's demo site, packaged for Cloudron
-<br>`Merge pull request #4 from rmdes/chore/latest-quickstart` (2026-12-30)
-
-[indiekit-deploy](https://github.com/rmdes/indiekit-deploy) — Docker Compose + Ansible deployment for Indiekit (IndieWeb server + Eleventy sta
-<br>`Merge pull request #5 from rmdes/feat/current-indiekit` (2026-12-30)
-
-[indiekit](https://github.com/rmdes/indiekit) — The little Node.js server with all the parts needed to publish content to your p
-<br>`chore: update dependencies` (2026-12-29)
-
-[newsdiff](https://github.com/rmdes/newsdiff) — Monitor RSS feeds for article changes and display visual diffs
-<br>`fix: WebSub signatures, admin protection, off-feed re-checks` (2026-12-29)
+<br>`Merge pull request #24 from rmdes/chore/theme-activity-graph` (2026-12-30)
 <!-- active_repos ends -->
 
 ### Recently Starred
@@ -62,18 +62,18 @@ More on [rmendes.net](https://rmendes.net/)
 
 ### Deployments
 <!-- pipelines starts -->
-[![Cloudron](https://github.com/rmdes/indiekit-cloudron/actions/workflows/build-image.yml/badge.svg)](https://github.com/rmdes/indiekit-cloudron/actions/runs/52646911108)
+[![Cloudron](https://github.com/rmdes/indiekit-cloudron/actions/workflows/build-image.yml/badge.svg)](https://github.com/rmdes/indiekit-cloudron/actions/runs/52664239912)
 **Cloudron** — Production deployment at rmendes.net
-Last build: `Merge pull request #23 from rmdes/chore/theme-og-names` (2026-12-30, 1m 58s)
+Last build: `Merge pull request #24 from rmdes/chore/theme-activity-graph` (2026-12-30, 2m 17s)
 
-[![Docker Compose](https://github.com/rmdes/indiekit-deploy/actions/workflows/build-images.yml/badge.svg)](https://github.com/rmdes/indiekit-deploy/actions/runs/52643869661)
+[![Docker Compose](https://github.com/rmdes/indiekit-deploy/actions/workflows/build-images.yml/badge.svg)](https://github.com/rmdes/indiekit-deploy/actions/runs/52650462846)
 **Docker Compose** — Standalone server deployment
-Last build: `Merge pull request #5 from rmdes/feat/current-indiekit` (2026-12-30, 4m 35s)
+Last build: `Merge pull request #6 from rmdes/fix/preview-images` (2026-12-30, 4m 9s)
 <!-- pipelines ends -->
 
 ### npm Downloads
 <!-- npm_stats starts -->
-**25,680** downloads last month across **33** packages
+**24,082** downloads last month across **27** packages
 
 | Package | Downloads |
 |---------|-----------|
@@ -83,7 +83,7 @@ Last build: `Merge pull request #5 from rmdes/feat/current-indiekit` (2026-12-30
 | [indiekit-endpoint-github](https://www.npmjs.com/package/@rmdes/indiekit-endpoint-github) | 1,090 |
 | [indiekit-endpoint-rss](https://www.npmjs.com/package/@rmdes/indiekit-endpoint-rss) | 1,027 |
 
-<details><summary>See all 33 packages</summary>
+<details><summary>See all 27 packages</summary>
 
 | Package | Downloads |
 |---------|-----------|
@@ -104,16 +104,10 @@ Last build: `Merge pull request #5 from rmdes/feat/current-indiekit` (2026-12-30
 | [indiekit-syndicator-mastodon](https://www.npmjs.com/package/@rmdes/indiekit-syndicator-mastodon) | 551 |
 | [indiekit-endpoint-micropub](https://www.npmjs.com/package/@rmdes/indiekit-endpoint-micropub) | 516 |
 | [indiekit-endpoint-youtube](https://www.npmjs.com/package/@rmdes/indiekit-endpoint-youtube) | 491 |
-| [indiekit-endpoint-homepage](https://www.npmjs.com/package/@rmdes/indiekit-endpoint-homepage) | 465 |
 | [indiekit-endpoint-readlater](https://www.npmjs.com/package/@rmdes/indiekit-endpoint-readlater) | 454 |
-| [indiekit-endpoint-linkedin](https://www.npmjs.com/package/@rmdes/indiekit-endpoint-linkedin) | 408 |
 | [indiekit-syndicator-linkedin](https://www.npmjs.com/package/@rmdes/indiekit-syndicator-linkedin) | 373 |
 | [indiekit-endpoint-donation](https://www.npmjs.com/package/@rmdes/indiekit-endpoint-donation) | 329 |
-| [indiekit-endpoint-auth](https://www.npmjs.com/package/@rmdes/indiekit-endpoint-auth) | 286 |
-| [indiekit-endpoint-share](https://www.npmjs.com/package/@rmdes/indiekit-endpoint-share) | 171 |
 | [indiekit-post-type-page](https://www.npmjs.com/package/@rmdes/indiekit-post-type-page) | 161 |
-| [indiekit-endpoint-files](https://www.npmjs.com/package/@rmdes/indiekit-endpoint-files) | 139 |
-| [indiekit-startup-gate](https://www.npmjs.com/package/@rmdes/indiekit-startup-gate) | 129 |
 | [indiekit-syndicator-indienews](https://www.npmjs.com/package/@rmdes/indiekit-syndicator-indienews) | 112 |
 
 </details>
