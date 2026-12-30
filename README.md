@@ -9,28 +9,28 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 ### Recently Active
 <!-- active_repos starts -->
 [rsc](https://github.com/rmdes/rsc) — RSC — Really Simple Conversations — is a feeds-native social timeline: people wh
-<br>`feat: For you shows replies and mentions from other websites` (2026-12-30)
+<br>`feat(web): New post opens with one tap on a phone, and can r` (2026-12-30)
 
 [indiekit-quickstart-demo](https://github.com/rmdes/indiekit-quickstart-demo) — The Indiekit quickstart's demo site, packaged for Cloudron
-<br>`Merge pull request #10 from rmdes/feat/sender-140` (2026-12-30)
+<br>`Merge pull request #12 from rmdes/feat/podroll-120` (2026-12-30)
 
 [indiekit-quickstart](https://github.com/getindiekit/indiekit-quickstart) — Indiekit and an Eleventy theme on any Docker host in five steps
-<br>`Merge pull request #30 from getindiekit/chore/webmention-sen` (2026-12-30)
+<br>`Merge pull request #32 from getindiekit/chore/podroll-1.2.0` (2026-12-30)
 
 [indiekit-cloudron](https://github.com/rmdes/indiekit-cloudron) — Indiekit deployment for Cloudron with IndieWeb-native Eleventy theme
-<br>`Merge pull request #29 from rmdes/chore/registry-wms-140` (2026-12-30)
+<br>`Merge pull request #31 from rmdes/chore/registry-podroll-120` (2026-12-30)
 
 [indiekit-plugin-registry](https://github.com/rmdes/indiekit-plugin-registry) — Shared plugin catalog for indiekit-cloudron and indiekit-deploy
-<br>`Merge pull request #12 from rmdes/chore/webmention-sender-1.` (2026-12-30)
+<br>`Merge pull request #14 from rmdes/chore/podroll-1.2.0` (2026-12-30)
 
-[indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
-<br>`fix(indiekit): keep each request's values on its response` (2026-12-30)
+[indiekit-endpoint-podroll](https://github.com/rmdes/indiekit-endpoint-podroll) — Podcast roll endpoint for Indiekit - aggregates episodes from FreshRSS with OPML
+<br>`Merge pull request #5 from rmdes/feat/safe-sync` (2026-12-30)
+
+[bsky.rss](https://github.com/rmdes/bsky.rss) — A configurable RSS poster for Bluesky - fleet or standalone mode - actively bein
+<br>`chore(release): 2.19.4 (feed reliability) (#140)` (2026-12-29)
 
 [indiekit-endpoint-webmention-sender](https://github.com/rmdes/indiekit-endpoint-webmention-sender) — Webmention sender endpoint for Indiekit. Automatically discovers and sends webme
-<br>`Merge pull request #4 from rmdes/feat/find-results` (2026-12-30)
-
-[indiekit](https://github.com/rmdes/indiekit) — The little Node.js server with all the parts needed to publish content to your p
-<br>`fix(indiekit): keep each request's values on its response` (2026-12-30)
+<br>`Merge pull request #5 from rmdes/fix/failed-or-not-accepted` (2026-12-30)
 <!-- active_repos ends -->
 
 ### Recently Starred
@@ -62,9 +62,9 @@ More on [rmendes.net](https://rmendes.net/)
 
 ### Deployments
 <!-- pipelines starts -->
-[![Cloudron](https://github.com/rmdes/indiekit-cloudron/actions/workflows/build-image.yml/badge.svg)](https://github.com/rmdes/indiekit-cloudron/actions/runs/52788457699)
+[![Cloudron](https://github.com/rmdes/indiekit-cloudron/actions/workflows/build-image.yml/badge.svg)](https://github.com/rmdes/indiekit-cloudron/actions/runs/52836084157)
 **Cloudron** — Production deployment at rmendes.net
-Last build: `Merge pull request #29 from rmdes/chore/registry-wms-140` (2026-12-30, 2m 58s)
+Last build: `Merge pull request #31 from rmdes/chore/registry-podroll-120` (2026-12-30, 2m 27s)
 
 [![Docker Compose](https://github.com/rmdes/indiekit-deploy/actions/workflows/build-images.yml/badge.svg)](https://github.com/rmdes/indiekit-deploy/actions/runs/52650462846)
 **Docker Compose** — Standalone server deployment
