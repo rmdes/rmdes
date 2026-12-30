@@ -8,29 +8,29 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Active
 <!-- active_repos starts -->
+[indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
+<br>`chore: update dependencies` (2026-12-29)
+
+[indiekit-cloudron](https://github.com/rmdes/indiekit-cloudron) — Indiekit deployment for Cloudron with IndieWeb-native Eleventy theme
+<br>`Merge pull request #23 from rmdes/chore/theme-og-names` (2026-12-30)
+
+[indiekit-eleventy-theme](https://github.com/rmdes/indiekit-eleventy-theme) — Eleventy theme for Indiekit-powered IndieWeb blogs
+<br>`Merge pull request #109 from rmdes/fix/og-dated-folders` (2026-12-30)
+
 [rsc](https://github.com/rmdes/rsc) — RSC — Really Simple Conversations — is a feeds-native social timeline: people wh
-<br>`docs: three corrections from the final review` (2026-12-29)
+<br>`fix(core): one feed for everybody who follows it, also by th` (2026-12-30)
+
+[indiekit-quickstart-demo](https://github.com/rmdes/indiekit-quickstart-demo) — The Indiekit quickstart's demo site, packaged for Cloudron
+<br>`Merge pull request #4 from rmdes/chore/latest-quickstart` (2026-12-30)
+
+[indiekit-deploy](https://github.com/rmdes/indiekit-deploy) — Docker Compose + Ansible deployment for Indiekit (IndieWeb server + Eleventy sta
+<br>`Merge pull request #5 from rmdes/feat/current-indiekit` (2026-12-30)
+
+[indiekit](https://github.com/rmdes/indiekit) — The little Node.js server with all the parts needed to publish content to your p
+<br>`chore: update dependencies` (2026-12-29)
 
 [newsdiff](https://github.com/rmdes/newsdiff) — Monitor RSS feeds for article changes and display visual diffs
 <br>`fix: WebSub signatures, admin protection, off-feed re-checks` (2026-12-29)
-
-[newsdiff-deploy](https://github.com/rmdes/newsdiff-deploy) — Docker Compose deployment for NewsDiff — self-hosted news article diff tracker
-<br>`chore: bump newsdiff to c700e71; admin password, client addr` (2026-12-29)
-
-[indiekit-quickstart](https://github.com/getindiekit/indiekit-quickstart) — Indiekit and an Eleventy theme on any Docker host in five steps
-<br>`Merge pull request #20 from getindiekit/feat/linkedin` (2026-12-29)
-
-[indiekit-cloudron](https://github.com/rmdes/indiekit-cloudron) — Indiekit deployment for Cloudron with IndieWeb-native Eleventy theme
-<br>`Update the plugin registry: linkedin 1.2.0` (2026-12-29)
-
-[indiekit-plugin-registry](https://github.com/rmdes/indiekit-plugin-registry) — Shared plugin catalog for indiekit-cloudron and indiekit-deploy
-<br>`Merge pull request #9 from rmdes/chore/linkedin-1.2.0` (2026-12-29)
-
-[indiekit-syndicator-linkedin](https://github.com/rmdes/indiekit-syndicator-linkedin) — LinkedIn syndicator for Indiekit, supporting notes and articles
-<br>`Merge pull request #3 from rmdes/fix/no-jsdom` (2026-12-29)
-
-[cloudron-newsdiff](https://github.com/rmdes/cloudron-newsdiff) — Cloudron packaging for NewsDiff — news article diff tracker
-<br>`chore: bump newsdiff to c700e71 (signatures, admin protectio` (2026-12-29)
 <!-- active_repos ends -->
 
 ### Recently Starred
@@ -62,13 +62,13 @@ More on [rmendes.net](https://rmendes.net/)
 
 ### Deployments
 <!-- pipelines starts -->
-[![Cloudron](https://github.com/rmdes/indiekit-cloudron/actions/workflows/build-image.yml/badge.svg)](https://github.com/rmdes/indiekit-cloudron/actions/runs/52578860810)
+[![Cloudron](https://github.com/rmdes/indiekit-cloudron/actions/workflows/build-image.yml/badge.svg)](https://github.com/rmdes/indiekit-cloudron/actions/runs/52646911108)
 **Cloudron** — Production deployment at rmendes.net
-Last build: `Update the plugin registry: linkedin 1.2.0` (2026-12-29, 2m 45s)
+Last build: `Merge pull request #23 from rmdes/chore/theme-og-names` (2026-12-30, 1m 58s)
 
-[![Docker Compose](https://github.com/rmdes/indiekit-deploy/actions/workflows/build-images.yml/badge.svg)](https://github.com/rmdes/indiekit-deploy/actions/runs/52154239180)
+[![Docker Compose](https://github.com/rmdes/indiekit-deploy/actions/workflows/build-images.yml/badge.svg)](https://github.com/rmdes/indiekit-deploy/actions/runs/52643869661)
 **Docker Compose** — Standalone server deployment
-Last build: `Merge pull request #2 from rmdes/linkedin-one-plugin` (2026-12-27, 3m 39s)
+Last build: `Merge pull request #5 from rmdes/feat/current-indiekit` (2026-12-30, 4m 35s)
 <!-- pipelines ends -->
 
 ### npm Downloads
