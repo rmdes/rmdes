@@ -8,29 +8,29 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Active
 <!-- active_repos starts -->
-[rsc](https://github.com/rmdes/rsc) — RSC — Really Simple Conversations — is a feeds-native social timeline: people wh
-<br>`feat(web): New post opens with one tap on a phone, and can r` (2026-12-30)
+[newsdiff](https://github.com/rmdes/newsdiff) — Monitor RSS feeds for article changes and display visual diffs
+<br>`fix(diff-view): replaced paragraphs shown whole, headline se` (2026-12-31)
+
+[newsdiff-deploy](https://github.com/rmdes/newsdiff-deploy) — Docker Compose deployment for NewsDiff — self-hosted news article diff tracker
+<br>`chore: bump newsdiff to 17a7def (diff view polish)` (2026-12-31)
+
+[cloudron-newsdiff](https://github.com/rmdes/cloudron-newsdiff) — Cloudron packaging for NewsDiff — news article diff tracker
+<br>`chore: bump newsdiff to 17a7def (diff view polish)` (2026-12-31)
 
 [indiekit-quickstart-demo](https://github.com/rmdes/indiekit-quickstart-demo) — The Indiekit quickstart's demo site, packaged for Cloudron
-<br>`Merge pull request #12 from rmdes/feat/podroll-120` (2026-12-30)
+<br>`Merge pull request #15 from rmdes/feat/podroll-140` (2026-12-31)
 
 [indiekit-quickstart](https://github.com/getindiekit/indiekit-quickstart) — Indiekit and an Eleventy theme on any Docker host in five steps
-<br>`Merge pull request #32 from getindiekit/chore/podroll-1.2.0` (2026-12-30)
+<br>`Merge pull request #35 from getindiekit/chore/podroll-1.4.0` (2026-12-31)
 
 [indiekit-cloudron](https://github.com/rmdes/indiekit-cloudron) — Indiekit deployment for Cloudron with IndieWeb-native Eleventy theme
-<br>`Merge pull request #31 from rmdes/chore/registry-podroll-120` (2026-12-30)
+<br>`Merge pull request #33 from rmdes/chore/registry-podroll-140` (2026-12-31)
 
 [indiekit-plugin-registry](https://github.com/rmdes/indiekit-plugin-registry) — Shared plugin catalog for indiekit-cloudron and indiekit-deploy
-<br>`Merge pull request #14 from rmdes/chore/podroll-1.2.0` (2026-12-30)
+<br>`Merge pull request #16 from rmdes/chore/podroll-1.4.0` (2026-12-31)
 
 [indiekit-endpoint-podroll](https://github.com/rmdes/indiekit-endpoint-podroll) — Podcast roll endpoint for Indiekit - aggregates episodes from FreshRSS with OPML
-<br>`Merge pull request #5 from rmdes/feat/safe-sync` (2026-12-30)
-
-[bsky.rss](https://github.com/rmdes/bsky.rss) — A configurable RSS poster for Bluesky - fleet or standalone mode - actively bein
-<br>`chore(release): 2.19.4 (feed reliability) (#140)` (2026-12-29)
-
-[indiekit-endpoint-webmention-sender](https://github.com/rmdes/indiekit-endpoint-webmention-sender) — Webmention sender endpoint for Indiekit. Automatically discovers and sends webme
-<br>`Merge pull request #5 from rmdes/fix/failed-or-not-accepted` (2026-12-30)
+<br>`Merge pull request #8 from rmdes/feat/artwork` (2026-12-31)
 <!-- active_repos ends -->
 
 ### Recently Starred
@@ -62,9 +62,9 @@ More on [rmendes.net](https://rmendes.net/)
 
 ### Deployments
 <!-- pipelines starts -->
-[![Cloudron](https://github.com/rmdes/indiekit-cloudron/actions/workflows/build-image.yml/badge.svg)](https://github.com/rmdes/indiekit-cloudron/actions/runs/52836084157)
+[![Cloudron](https://github.com/rmdes/indiekit-cloudron/actions/workflows/build-image.yml/badge.svg)](https://github.com/rmdes/indiekit-cloudron/actions/runs/52884212045)
 **Cloudron** — Production deployment at rmendes.net
-Last build: `Merge pull request #31 from rmdes/chore/registry-podroll-120` (2026-12-30, 2m 27s)
+Last build: `Merge pull request #33 from rmdes/chore/registry-podroll-140` (2026-12-31, 2m 10s)
 
 [![Docker Compose](https://github.com/rmdes/indiekit-deploy/actions/workflows/build-images.yml/badge.svg)](https://github.com/rmdes/indiekit-deploy/actions/runs/52650462846)
 **Docker Compose** — Standalone server deployment
