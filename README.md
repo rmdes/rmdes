@@ -9,32 +9,36 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 ### Recently Active
 <!-- active_repos starts -->
 [rsc](https://github.com/rmdes/rsc) — RSC — Really Simple Conversations — is a feeds-native social timeline: people wh
-<br>`fix(web): say when a device is not connected to Mastodon or ` (2026-12-31)
-
-[bsky.rss](https://github.com/rmdes/bsky.rss) — A configurable RSS poster for Bluesky - fleet or standalone mode - actively bein
-<br>`chore(deps): Update dependency tsx to v4.23.18 (#141)` (2026-12-31)
-
-[newsdiff](https://github.com/rmdes/newsdiff) — Monitor RSS feeds for article changes and display visual diffs
-<br>`fix(diff-view): replaced paragraphs shown whole, headline se` (2026-12-31)
-
-[newsdiff-deploy](https://github.com/rmdes/newsdiff-deploy) — Docker Compose deployment for NewsDiff — self-hosted news article diff tracker
-<br>`chore: bump newsdiff to 17a7def (diff view polish)` (2026-12-31)
-
-[cloudron-newsdiff](https://github.com/rmdes/cloudron-newsdiff) — Cloudron packaging for NewsDiff — news article diff tracker
-<br>`chore: bump newsdiff to 17a7def (diff view polish)` (2026-12-31)
-
-[indiekit-quickstart-demo](https://github.com/rmdes/indiekit-quickstart-demo) — The Indiekit quickstart's demo site, packaged for Cloudron
-<br>`Merge pull request #15 from rmdes/feat/podroll-140` (2026-12-31)
-
-[indiekit-quickstart](https://github.com/getindiekit/indiekit-quickstart) — Indiekit and an Eleventy theme on any Docker host in five steps
-<br>`Merge pull request #35 from getindiekit/chore/podroll-1.4.0` (2026-12-31)
+<br>`Merge commit '18b25659' into worktree-link-cards` (2026-12-31)
 
 [indiekit-cloudron](https://github.com/rmdes/indiekit-cloudron) — Indiekit deployment for Cloudron with IndieWeb-native Eleventy theme
-<br>`Merge pull request #33 from rmdes/chore/registry-podroll-140` (2026-12-31)
+<br>`Merge pull request #36 from rmdes/chore/one-webmention-timer` (2026-12-31)
+
+[indiekit-eleventy-theme](https://github.com/rmdes/indiekit-eleventy-theme) — Eleventy theme for Indiekit-powered IndieWeb blogs
+<br>`Merge pull request #116 from rmdes/fix/blogroll-all-blogs` (2026-12-31)
+
+[superbrain](https://github.com/rmdes/superbrain) —  A personal, private, local superbrain that understands your whole life.
+<br>`fix: Usage shows the calls from before counting began, copie` (2026-12-31)
+
+[bsky.rss](https://github.com/rmdes/bsky.rss) — A configurable RSS poster for Bluesky - fleet or standalone mode - actively bein
+<br>`chore(deps): Update dependency tar to v8.2.1 [SECURITY] (#14` (2026-12-31)
+
+[indiekit-quickstart-demo](https://github.com/rmdes/indiekit-quickstart-demo) — The Indiekit quickstart's demo site, packaged for Cloudron
+<br>`Merge pull request #17 from rmdes/chore/blogroll-1.3.0` (2026-12-31)
+
+[indiekit-quickstart](https://github.com/getindiekit/indiekit-quickstart) — Indiekit and an Eleventy theme on any Docker host in five steps
+<br>`Merge pull request #37 from getindiekit/chore/blogroll-1.3.0` (2026-12-31)
+
+[indiekit-plugin-registry](https://github.com/rmdes/indiekit-plugin-registry) — Shared plugin catalog for indiekit-cloudron and indiekit-deploy
+<br>`Merge pull request #17 from rmdes/chore/blogroll-1.3.0` (2026-12-31)
 <!-- active_repos ends -->
 
 ### Recently Starred
 <!-- starred starts -->
+[tinyhumansai/superbrain](https://github.com/tinyhumansai/superbrain) —  A personal, private, local superbrain that understands your whole life.
+
+[the-shop/mitnc](https://github.com/the-shop/mitnc) — MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Con
+
 [timasin/agent-wrapped](https://github.com/timasin/agent-wrapped) — Spotify Wrapped for your coding agents - Works for Claude Code and Codex!!
 
 [Aryan-Techie/phonebox-dekko](https://github.com/Aryan-Techie/phonebox-dekko) — Your old phone has a new job: Dekko turns an iPhone, iPad or Android phone into 
@@ -46,10 +50,6 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 [ni-c/ntfy-mcp](https://github.com/ni-c/ntfy-mcp) — MCP server for ntfy: publish notifications, read cached messages, manage users a
 
 [AlohaSocial/social](https://github.com/AlohaSocial/social) — 🎉 Social can be used for work, or to connect to the fediverse!
-
-[seekr-osint/seekr](https://github.com/seekr-osint/seekr) — A multi-purpose OSINT toolkit with a neat web-interface.
-
-[mattpocock/sandcastle](https://github.com/mattpocock/sandcastle) — Orchestrate sandboxed coding agents in TypeScript with sandcastle.run()
 <!-- starred ends -->
 
 </td><td valign="top" width="50%">
@@ -62,9 +62,9 @@ More on [rmendes.net](https://rmendes.net/)
 
 ### Deployments
 <!-- pipelines starts -->
-[![Cloudron](https://github.com/rmdes/indiekit-cloudron/actions/workflows/build-image.yml/badge.svg)](https://github.com/rmdes/indiekit-cloudron/actions/runs/52884212045)
+[![Cloudron](https://github.com/rmdes/indiekit-cloudron/actions/workflows/build-image.yml/badge.svg)](https://github.com/rmdes/indiekit-cloudron/actions/runs/53006028400)
 **Cloudron** — Production deployment at rmendes.net
-Last build: `Merge pull request #33 from rmdes/chore/registry-podroll-140` (2026-12-31, 2m 10s)
+Last build: `Merge pull request #36 from rmdes/chore/one-webmention-timer` (2026-12-31, 2m 7s)
 
 [![Docker Compose](https://github.com/rmdes/indiekit-deploy/actions/workflows/build-images.yml/badge.svg)](https://github.com/rmdes/indiekit-deploy/actions/runs/52650462846)
 **Docker Compose** — Standalone server deployment
