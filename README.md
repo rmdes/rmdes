@@ -9,7 +9,7 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 ### Recently Active
 <!-- active_repos starts -->
 [rsc](https://github.com/rmdes/rsc) — RSC — Really Simple Conversations — is a feeds-native social timeline: people wh
-<br>`Merge commit '18b25659' into worktree-link-cards` (2026-12-31)
+<br>`fix(core): apps get 401 for a missing right, and HTML keeps ` (2026-12-31)
 
 [indiekit-cloudron](https://github.com/rmdes/indiekit-cloudron) — Indiekit deployment for Cloudron with IndieWeb-native Eleventy theme
 <br>`Merge pull request #36 from rmdes/chore/one-webmention-timer` (2026-12-31)
