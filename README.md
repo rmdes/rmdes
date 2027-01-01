@@ -8,33 +8,39 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Active
 <!-- active_repos starts -->
-[bsky.rss](https://github.com/rmdes/bsky.rss) — A configurable RSS poster for Bluesky - fleet or standalone mode - actively bein
-<br>`chore(deps): Update dependency @atproto/api to v0.35.1 (#143` (2027-01-01)
-
 [newsdiff](https://github.com/rmdes/newsdiff) — Monitor RSS feeds for article changes and display visual diffs
-<br>`fix(extractor): an archive page marked up as a feed is not a` (2026-12-31)
-
-[indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
-<br>`fix(frontend): show full host when client name includes a po` (2026-12-31)
+<br>`feat(import): choose which kinds of page a sitemap import ta` (2027-01-01)
 
 [rsc](https://github.com/rmdes/rsc) — RSC — Really Simple Conversations — is a feeds-native social timeline: people wh
-<br>`fix(core): apps get 401 for a missing right, and HTML keeps ` (2026-12-31)
+<br>`feat(core): a post from an app keeps the date it was written` (2027-01-01)
+
+[indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
+<br>`chore(deps): bump actions/cache from 4 to 6` (2027-01-01)
+
+[bsky.rss](https://github.com/rmdes/bsky.rss) — A configurable RSS poster for Bluesky - fleet or standalone mode - actively bein
+<br>`chore(deps): Update dependency @jsquash/webp to v1.6.0 (#144` (2027-01-01)
+
+[indiekit-eleventy-theme](https://github.com/rmdes/indiekit-eleventy-theme) — Eleventy theme for Indiekit-powered IndieWeb blogs
+<br>`chore(deps): update dependency satori to v0.67.2 (#117)` (2027-01-01)
+
+[newsdiff-deploy](https://github.com/rmdes/newsdiff-deploy) — Docker Compose deployment for NewsDiff — self-hosted news article diff tracker
+<br>`chore: bump newsdiff to c800984 (sitemap import with chosen ` (2027-01-01)
+
+[cloudron-newsdiff](https://github.com/rmdes/cloudron-newsdiff) — Cloudron packaging for NewsDiff — news article diff tracker
+<br>`chore: bump newsdiff to c800984 (sitemap import with chosen ` (2027-01-01)
 
 [indiekit-cloudron](https://github.com/rmdes/indiekit-cloudron) — Indiekit deployment for Cloudron with IndieWeb-native Eleventy theme
 <br>`Merge pull request #36 from rmdes/chore/one-webmention-timer` (2026-12-31)
-
-[indiekit-eleventy-theme](https://github.com/rmdes/indiekit-eleventy-theme) — Eleventy theme for Indiekit-powered IndieWeb blogs
-<br>`Merge pull request #116 from rmdes/fix/blogroll-all-blogs` (2026-12-31)
-
-[superbrain](https://github.com/rmdes/superbrain) —  A personal, private, local superbrain that understands your whole life.
-<br>`fix: Usage shows the calls from before counting began, copie` (2026-12-31)
-
-[indiekit-quickstart-demo](https://github.com/rmdes/indiekit-quickstart-demo) — The Indiekit quickstart's demo site, packaged for Cloudron
-<br>`Merge pull request #17 from rmdes/chore/blogroll-1.3.0` (2026-12-31)
 <!-- active_repos ends -->
 
 ### Recently Starred
 <!-- starred starts -->
+[Ade-Adeleke/judge-checker](https://github.com/Ade-Adeleke/judge-checker) — Every eval tool asks an LLM for a score. judge-checker tells you whether to beli
+
+[vercel-labs/portless](https://github.com/vercel-labs/portless) — Replace port numbers with stable, named local URLs. For humans and agents.
+
+[romiluz13/cc10x](https://github.com/romiluz13/cc10x) — The Loop Engine for Claude Code — engineer the loop, not the prompt. 1 router · 
+
 [tinyhumansai/superbrain](https://github.com/tinyhumansai/superbrain) —  A personal, private, local superbrain that understands your whole life.
 
 [the-shop/mitnc](https://github.com/the-shop/mitnc) — MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Con
@@ -44,12 +50,6 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 [Aryan-Techie/phonebox-dekko](https://github.com/Aryan-Techie/phonebox-dekko) — Your old phone has a new job: Dekko turns an iPhone, iPad or Android phone into 
 
 [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) — 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯
-
-[MiaAI-Lab/NemoChonk-Engine](https://github.com/MiaAI-Lab/NemoChonk-Engine) — Run NemoChonk Nano and Flash on your Sparks or RTX PRO 6000
-
-[ni-c/ntfy-mcp](https://github.com/ni-c/ntfy-mcp) — MCP server for ntfy: publish notifications, read cached messages, manage users a
-
-[AlohaSocial/social](https://github.com/AlohaSocial/social) — 🎉 Social can be used for work, or to connect to the fediverse!
 <!-- starred ends -->
 
 </td><td valign="top" width="50%">
