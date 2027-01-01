@@ -8,48 +8,48 @@ Middleware engineer and DevOps based in Brussels. Building [Indiekit](https://ge
 
 ### Recently Active
 <!-- active_repos starts -->
-[newsdiff](https://github.com/rmdes/newsdiff) — Monitor RSS feeds for article changes and display visual diffs
-<br>`feat(import): choose which kinds of page a sitemap import ta` (2027-01-01)
-
 [rsc](https://github.com/rmdes/rsc) — RSC — Really Simple Conversations — is a feeds-native social timeline: people wh
-<br>`feat(core): a post from an app keeps the date it was written` (2027-01-01)
+<br>`fix(web): the menus of the selected feeds open in sight` (2027-01-01)
 
-[indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
-<br>`chore(deps): bump actions/cache from 4 to 6` (2027-01-01)
+[newsdiff](https://github.com/rmdes/newsdiff) — Monitor RSS feeds for article changes and display visual diffs
+<br>`feat(live-blog): store the entries a live blog declares with` (2027-01-01)
 
 [bsky.rss](https://github.com/rmdes/bsky.rss) — A configurable RSS poster for Bluesky - fleet or standalone mode - actively bein
 <br>`chore(deps): Update dependency @jsquash/webp to v1.6.0 (#144` (2027-01-01)
 
-[indiekit-eleventy-theme](https://github.com/rmdes/indiekit-eleventy-theme) — Eleventy theme for Indiekit-powered IndieWeb blogs
-<br>`chore(deps): update dependency satori to v0.67.2 (#117)` (2027-01-01)
-
 [newsdiff-deploy](https://github.com/rmdes/newsdiff-deploy) — Docker Compose deployment for NewsDiff — self-hosted news article diff tracker
-<br>`chore: bump newsdiff to c800984 (sitemap import with chosen ` (2027-01-01)
+<br>`chore: bump newsdiff to ec2dbb4 (store live-blog entry lists` (2027-01-01)
 
 [cloudron-newsdiff](https://github.com/rmdes/cloudron-newsdiff) — Cloudron packaging for NewsDiff — news article diff tracker
-<br>`chore: bump newsdiff to c800984 (sitemap import with chosen ` (2027-01-01)
+<br>`chore: bump newsdiff to ec2dbb4 (store live-blog entry lists` (2027-01-01)
 
 [indiekit-cloudron](https://github.com/rmdes/indiekit-cloudron) — Indiekit deployment for Cloudron with IndieWeb-native Eleventy theme
-<br>`Merge pull request #36 from rmdes/chore/one-webmention-timer` (2026-12-31)
+<br>`Merge pull request #37 from rmdes/chore/theme-rsvp` (2027-01-01)
+
+[indiekit-eleventy-theme](https://github.com/rmdes/indiekit-eleventy-theme) — Eleventy theme for Indiekit-powered IndieWeb blogs
+<br>`Merge pull request #118 from rmdes/fix/rsvp-answer` (2027-01-01)
+
+[indiekit](https://github.com/getindiekit/indiekit) — The little Node.js server with all the parts needed to publish content to your p
+<br>`chore(deps): bump actions/cache from 4 to 6` (2027-01-01)
 <!-- active_repos ends -->
 
 ### Recently Starred
 <!-- starred starts -->
-[Ade-Adeleke/judge-checker](https://github.com/Ade-Adeleke/judge-checker) — Every eval tool asks an LLM for a score. judge-checker tells you whether to beli
+[Zefan-Cai/LastKV](https://github.com/Zefan-Cai/LastKV) — 
+
+[off-by-some/VectorRabbit](https://github.com/off-by-some/VectorRabbit) — VectorRabbit is a browser-based image tracer and SVG editor for converting PNG, 
+
+[sunmodza/picgrep](https://github.com/sunmodza/picgrep) — Grep for local images in Rust — search by objects, layout, OCR & CLIP for termin
+
+[sabtain05/engo](https://github.com/sabtain05/engo) — Natural-English programming language & sandboxed rules engine in Go — bytecode V
+
+[moshood-adekunjo/judge-checker](https://github.com/moshood-adekunjo/judge-checker) — Every eval tool asks an LLM for a score. judge-checker tells you whether to beli
 
 [vercel-labs/portless](https://github.com/vercel-labs/portless) — Replace port numbers with stable, named local URLs. For humans and agents.
 
 [romiluz13/cc10x](https://github.com/romiluz13/cc10x) — The Loop Engine for Claude Code — engineer the loop, not the prompt. 1 router · 
 
 [tinyhumansai/superbrain](https://github.com/tinyhumansai/superbrain) —  A personal, private, local superbrain that understands your whole life.
-
-[the-shop/mitnc](https://github.com/the-shop/mitnc) — MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Con
-
-[timasin/agent-wrapped](https://github.com/timasin/agent-wrapped) — Spotify Wrapped for your coding agents - Works for Claude Code and Codex!!
-
-[Aryan-Techie/phonebox-dekko](https://github.com/Aryan-Techie/phonebox-dekko) — Your old phone has a new job: Dekko turns an iPhone, iPad or Android phone into 
-
-[LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) — 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯
 <!-- starred ends -->
 
 </td><td valign="top" width="50%">
@@ -62,9 +62,9 @@ More on [rmendes.net](https://rmendes.net/)
 
 ### Deployments
 <!-- pipelines starts -->
-[![Cloudron](https://github.com/rmdes/indiekit-cloudron/actions/workflows/build-image.yml/badge.svg)](https://github.com/rmdes/indiekit-cloudron/actions/runs/53006028400)
+[![Cloudron](https://github.com/rmdes/indiekit-cloudron/actions/workflows/build-image.yml/badge.svg)](https://github.com/rmdes/indiekit-cloudron/actions/runs/53180992469)
 **Cloudron** — Production deployment at rmendes.net
-Last build: `Merge pull request #36 from rmdes/chore/one-webmention-timer` (2026-12-31, 2m 7s)
+Last build: `Merge pull request #37 from rmdes/chore/theme-rsvp` (2027-01-01, 1m 43s)
 
 [![Docker Compose](https://github.com/rmdes/indiekit-deploy/actions/workflows/build-images.yml/badge.svg)](https://github.com/rmdes/indiekit-deploy/actions/runs/52650462846)
 **Docker Compose** — Standalone server deployment
